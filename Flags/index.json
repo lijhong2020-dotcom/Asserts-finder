@@ -1,0 +1,3025 @@
+[
+  {
+    "id": "flags--clipart-flags-i--slide-003",
+    "name": "European Union",
+    "aliases": [
+      "European Union"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-003--european-union.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 3,
+    "source_member": "ppt/media/image2.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "欧盟",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-004",
+    "name": "Austria",
+    "aliases": [
+      "Austria"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-004--austria.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 4,
+    "source_member": "ppt/media/image3.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "奥地利",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-005",
+    "name": "Belgium",
+    "aliases": [
+      "Belgium"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-005--belgium.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 5,
+    "source_member": "ppt/media/image4.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "比利时",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-006",
+    "name": "Bulgaria",
+    "aliases": [
+      "Bulgaria"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-006--bulgaria.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 6,
+    "source_member": "ppt/media/image5.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "保加利亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-007",
+    "name": "Cyprus",
+    "aliases": [
+      "Cyprus"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-007--cyprus.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 7,
+    "source_member": "ppt/media/image6.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "塞浦路斯",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-008",
+    "name": "Czech Republic",
+    "aliases": [
+      "Czech Republic"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-008--czech-republic.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 8,
+    "source_member": "ppt/media/image7.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "捷克",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-009",
+    "name": "Denmark",
+    "aliases": [
+      "Denmark"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-009--denmark.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 9,
+    "source_member": "ppt/media/image8.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "丹麦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-010",
+    "name": "Estonia",
+    "aliases": [
+      "Estonia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-010--estonia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 10,
+    "source_member": "ppt/media/image9.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "爱沙尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-011",
+    "name": "Finland",
+    "aliases": [
+      "Finland"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-011--finland.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 11,
+    "source_member": "ppt/media/image10.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "芬兰",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-012",
+    "name": "France",
+    "aliases": [
+      "France"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-012--france.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 12,
+    "source_member": "ppt/media/image11.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "法国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-013",
+    "name": "Germany",
+    "aliases": [
+      "Germany"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-013--germany.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 13,
+    "source_member": "ppt/media/image12.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "德国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-014",
+    "name": "Greece",
+    "aliases": [
+      "Greece"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-014--greece.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 14,
+    "source_member": "ppt/media/image13.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "希腊",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-015",
+    "name": "Hungary",
+    "aliases": [
+      "Hungary"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-015--hungary.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 15,
+    "source_member": "ppt/media/image14.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "匈牙利",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-016",
+    "name": "Ireland",
+    "aliases": [
+      "Ireland"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-016--ireland.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 16,
+    "source_member": "ppt/media/image15.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "爱尔兰",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-017",
+    "name": "Italy",
+    "aliases": [
+      "Italy"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-017--italy.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 17,
+    "source_member": "ppt/media/image16.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "意大利",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-018",
+    "name": "Latvia",
+    "aliases": [
+      "Latvia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-018--latvia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 18,
+    "source_member": "ppt/media/image17.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "拉脱维亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-019",
+    "name": "Lithuania",
+    "aliases": [
+      "Lithuania"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-019--lithuania.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 19,
+    "source_member": "ppt/media/image18.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "立陶宛",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-020",
+    "name": "Luxembourg",
+    "aliases": [
+      "Luxembourg"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-020--luxembourg.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 20,
+    "source_member": "ppt/media/image19.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "卢森堡",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-021",
+    "name": "Malta",
+    "aliases": [
+      "Malta"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-021--malta.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 21,
+    "source_member": "ppt/media/image20.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "马耳他",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-022",
+    "name": "Netherlands",
+    "aliases": [
+      "Netherlands"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-022--netherlands.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 22,
+    "source_member": "ppt/media/image21.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "荷兰",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-023",
+    "name": "Poland",
+    "aliases": [
+      "Poland"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-023--poland.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 23,
+    "source_member": "ppt/media/image22.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "波兰",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-024",
+    "name": "Portugal",
+    "aliases": [
+      "Portugal"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-024--portugal.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 24,
+    "source_member": "ppt/media/image23.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "葡萄牙",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-025",
+    "name": "Romania",
+    "aliases": [
+      "Romania"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-025--romania.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 25,
+    "source_member": "ppt/media/image24.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "罗马尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-026",
+    "name": "Slovakia",
+    "aliases": [
+      "Slovakia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-026--slovakia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 26,
+    "source_member": "ppt/media/image25.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "斯洛伐克",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-027",
+    "name": "Slovenia",
+    "aliases": [
+      "Slovenia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-027--slovenia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 27,
+    "source_member": "ppt/media/image26.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "斯洛文尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-028",
+    "name": "Spain",
+    "aliases": [
+      "Spain"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-028--spain.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 28,
+    "source_member": "ppt/media/image27.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "西班牙",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-029",
+    "name": "Sweden",
+    "aliases": [
+      "Sweden"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-029--sweden.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 29,
+    "source_member": "ppt/media/image28.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "瑞典",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-030",
+    "name": "United Kingdom",
+    "aliases": [
+      "United Kingdom"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-030--united-kingdom.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 30,
+    "source_member": "ppt/media/image29.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "英国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-032",
+    "name": "Albania",
+    "aliases": [
+      "Albania"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-032--albania.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 32,
+    "source_member": "ppt/media/image30.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "阿尔巴尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-033",
+    "name": "Belarus",
+    "aliases": [
+      "Belarus"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-033--belarus.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 33,
+    "source_member": "ppt/media/image31.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "白俄罗斯",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-034",
+    "name": "Bosnia and Herzegovina",
+    "aliases": [
+      "Bosnia and Herzegovina"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-034--bosnia-and-herzegovina.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 34,
+    "source_member": "ppt/media/image32.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "波黑",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-035",
+    "name": "Croatia",
+    "aliases": [
+      "Croatia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-035--croatia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 35,
+    "source_member": "ppt/media/image33.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "克罗地亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-036",
+    "name": "Iceland",
+    "aliases": [
+      "Iceland"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-036--iceland.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 36,
+    "source_member": "ppt/media/image34.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "冰岛",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-037",
+    "name": "Kazakhstan",
+    "aliases": [
+      "Kazakhstan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-037--kazakhstan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 37,
+    "source_member": "ppt/media/image35.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "哈萨克斯坦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-038",
+    "name": "Kosovo",
+    "aliases": [
+      "Kosovo"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-038--kosovo.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 38,
+    "source_member": "ppt/media/image36.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "科索沃",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-039",
+    "name": "Macedonia",
+    "aliases": [
+      "Macedonia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-039--macedonia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 39,
+    "source_member": "ppt/media/image37.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "北马其顿",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-040",
+    "name": "Moldova",
+    "aliases": [
+      "Moldova"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-040--moldova.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 40,
+    "source_member": "ppt/media/image38.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "摩尔多瓦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-041",
+    "name": "Norway",
+    "aliases": [
+      "Norway"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-041--norway.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 41,
+    "source_member": "ppt/media/image39.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "挪威",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-042",
+    "name": "Russia",
+    "aliases": [
+      "Russia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-042--russia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 42,
+    "source_member": "ppt/media/image40.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "俄罗斯",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-043",
+    "name": "Serbia",
+    "aliases": [
+      "Serbia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-043--serbia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 43,
+    "source_member": "ppt/media/image41.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "塞尔维亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-044",
+    "name": "Switzerland",
+    "aliases": [
+      "Switzerland"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-044--switzerland.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 44,
+    "source_member": "ppt/media/image42.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "瑞士",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-045",
+    "name": "Turkey",
+    "aliases": [
+      "Turkey"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-045--turkey.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 45,
+    "source_member": "ppt/media/image43.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "土耳其",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-046",
+    "name": "Ukraine",
+    "aliases": [
+      "Ukraine"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-046--ukraine.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 46,
+    "source_member": "ppt/media/image44.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "乌克兰",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-048",
+    "name": "Argentina",
+    "aliases": [
+      "Argentina"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-048--argentina.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 48,
+    "source_member": "ppt/media/image45.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "阿根廷",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-049",
+    "name": "Bolivia",
+    "aliases": [
+      "Bolivia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-049--bolivia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 49,
+    "source_member": "ppt/media/image46.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "玻利维亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-050",
+    "name": "Brazil",
+    "aliases": [
+      "Brazil"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-050--brazil.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 50,
+    "source_member": "ppt/media/image47.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "巴西",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-051",
+    "name": "Canada",
+    "aliases": [
+      "Canada"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-051--canada.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 51,
+    "source_member": "ppt/media/image48.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "加拿大",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-052",
+    "name": "Chile",
+    "aliases": [
+      "Chile"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-052--chile.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 52,
+    "source_member": "ppt/media/image49.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "智利",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-053",
+    "name": "Colombia",
+    "aliases": [
+      "Colombia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-053--colombia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 53,
+    "source_member": "ppt/media/image50.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "哥伦比亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-054",
+    "name": "Costa Rica",
+    "aliases": [
+      "Costa Rica"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-054--costa-rica.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 54,
+    "source_member": "ppt/media/image51.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "哥斯达黎加",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-055",
+    "name": "Ecuador",
+    "aliases": [
+      "Ecuador"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-055--ecuador.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 55,
+    "source_member": "ppt/media/image52.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "厄瓜多尔",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-056",
+    "name": "El Salvador",
+    "aliases": [
+      "El Salvador"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-056--el-salvador.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 56,
+    "source_member": "ppt/media/image53.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "萨尔瓦多",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-057",
+    "name": "Guatemala",
+    "aliases": [
+      "Guatemala"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-057--guatemala.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 57,
+    "source_member": "ppt/media/image54.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "危地马拉",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-058",
+    "name": "Honduras",
+    "aliases": [
+      "Honduras"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-058--honduras.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 58,
+    "source_member": "ppt/media/image55.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "洪都拉斯",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-059",
+    "name": "Mexico",
+    "aliases": [
+      "Mexico"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-059--mexico.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 59,
+    "source_member": "ppt/media/image56.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "墨西哥",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-060",
+    "name": "Nicaragua",
+    "aliases": [
+      "Nicaragua"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-060--nicaragua.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 60,
+    "source_member": "ppt/media/image57.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "尼加拉瓜",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-061",
+    "name": "Panama",
+    "aliases": [
+      "Panama"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-061--panama.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 61,
+    "source_member": "ppt/media/image58.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "巴拿马",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-062",
+    "name": "Paraguay",
+    "aliases": [
+      "Paraguay"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-062--paraguay.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 62,
+    "source_member": "ppt/media/image59.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "巴拉圭",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-063",
+    "name": "Peru",
+    "aliases": [
+      "Peru"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-063--peru.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 63,
+    "source_member": "ppt/media/image60.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "秘鲁",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-064",
+    "name": "Uruguay",
+    "aliases": [
+      "Uruguay"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-064--uruguay.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 64,
+    "source_member": "ppt/media/image61.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "乌拉圭",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-065",
+    "name": "USA",
+    "aliases": [
+      "USA"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-065--usa.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 65,
+    "source_member": "ppt/media/image62.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "美国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-066",
+    "name": "Venezuela",
+    "aliases": [
+      "Venezuela"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-066--venezuela.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 66,
+    "source_member": "ppt/media/image63.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "委内瑞拉",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-068",
+    "name": "Australia",
+    "aliases": [
+      "Australia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-068--australia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 68,
+    "source_member": "ppt/media/image64.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "澳大利亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-069",
+    "name": "China",
+    "aliases": [
+      "China"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-069--china.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 69,
+    "source_member": "ppt/media/image65.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "中国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-070",
+    "name": "Hong Kong",
+    "aliases": [
+      "Hong Kong"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-070--hong-kong.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 70,
+    "source_member": "ppt/media/image66.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "中国香港",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-071",
+    "name": "India",
+    "aliases": [
+      "India"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-071--india.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 71,
+    "source_member": "ppt/media/image67.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "印度",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-072",
+    "name": "Indonesia",
+    "aliases": [
+      "Indonesia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-072--indonesia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 72,
+    "source_member": "ppt/media/image68.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "印度尼西亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-073",
+    "name": "Japan",
+    "aliases": [
+      "Japan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-073--japan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 73,
+    "source_member": "ppt/media/image69.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "日本",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-074",
+    "name": "Malaysia",
+    "aliases": [
+      "Malaysia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-074--malaysia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 74,
+    "source_member": "ppt/media/image70.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "马来西亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-075",
+    "name": "New Zealand",
+    "aliases": [
+      "New Zealand"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-075--new-zealand.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 75,
+    "source_member": "ppt/media/image71.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "新西兰",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-076",
+    "name": "Singapore",
+    "aliases": [
+      "Singapore"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-076--singapore.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 76,
+    "source_member": "ppt/media/image72.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "新加坡",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-077",
+    "name": "South Korea",
+    "aliases": [
+      "South Korea"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-077--south-korea.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 77,
+    "source_member": "ppt/media/image73.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "韩国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-078",
+    "name": "Taiwan",
+    "aliases": [
+      "Taiwan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-078--taiwan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 78,
+    "source_member": "ppt/media/image74.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "中国台湾",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-079",
+    "name": "Thailand",
+    "aliases": [
+      "Thailand"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-079--thailand.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 79,
+    "source_member": "ppt/media/image75.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "泰国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-080",
+    "name": "Vietnam",
+    "aliases": [
+      "Vietnam"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-080--vietnam.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 80,
+    "source_member": "ppt/media/image76.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "越南",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-082",
+    "name": "Algeria",
+    "aliases": [
+      "Algeria"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-082--algeria.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 82,
+    "source_member": "ppt/media/image77.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "阿尔及利亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-083",
+    "name": "Angola",
+    "aliases": [
+      "Angola"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-083--angola.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 83,
+    "source_member": "ppt/media/image78.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "安哥拉",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-084",
+    "name": "Benin",
+    "aliases": [
+      "Benin"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-084--benin.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 84,
+    "source_member": "ppt/media/image79.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "贝宁",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-085",
+    "name": "Botswana",
+    "aliases": [
+      "Botswana"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-085--botswana.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 85,
+    "source_member": "ppt/media/image80.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "博茨瓦纳",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-086",
+    "name": "Burkina Faso",
+    "aliases": [
+      "Burkina Faso"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-086--burkina-faso.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 86,
+    "source_member": "ppt/media/image81.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "布基纳法索",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-087",
+    "name": "Burundi",
+    "aliases": [
+      "Burundi"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-087--burundi.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 87,
+    "source_member": "ppt/media/image82.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "布隆迪",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-088",
+    "name": "Cameroon",
+    "aliases": [
+      "Cameroon"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-088--cameroon.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 88,
+    "source_member": "ppt/media/image83.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "喀麦隆",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-089",
+    "name": "Central African Republic",
+    "aliases": [
+      "Central African Republic"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-089--central-african-republic.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 89,
+    "source_member": "ppt/media/image84.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "中非共和国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-090",
+    "name": "Chad",
+    "aliases": [
+      "Chad"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-090--chad.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 90,
+    "source_member": "ppt/media/image85.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "乍得",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-091",
+    "name": "Congo",
+    "aliases": [
+      "Congo"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-091--congo.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 91,
+    "source_member": "ppt/media/image86.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "刚果共和国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-092",
+    "name": "Ivory Coast",
+    "aliases": [
+      "Ivory Coast"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-092--ivory-coast.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 92,
+    "source_member": "ppt/media/image87.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "科特迪瓦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-093",
+    "name": "Democratic Republic of the Congo",
+    "aliases": [
+      "Democratic Republic of the Congo"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-093--democratic-republic-of-the-congo.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 93,
+    "source_member": "ppt/media/image88.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "刚果民主共和国",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-094",
+    "name": "Egypt",
+    "aliases": [
+      "Egypt"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-094--egypt.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 94,
+    "source_member": "ppt/media/image89.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "埃及",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-095",
+    "name": "Eritrea",
+    "aliases": [
+      "Eritrea"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-095--eritrea.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 95,
+    "source_member": "ppt/media/image90.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "厄立特里亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-096",
+    "name": "Ethiopia",
+    "aliases": [
+      "Ethiopia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-096--ethiopia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 96,
+    "source_member": "ppt/media/image91.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "埃塞俄比亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-097",
+    "name": "Ghana",
+    "aliases": [
+      "Ghana"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-097--ghana.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 97,
+    "source_member": "ppt/media/image92.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "加纳",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-098",
+    "name": "Guinea",
+    "aliases": [
+      "Guinea"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-098--guinea.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 98,
+    "source_member": "ppt/media/image93.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "几内亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-099",
+    "name": "Kenya",
+    "aliases": [
+      "Kenya"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-099--kenya.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 99,
+    "source_member": "ppt/media/image94.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "肯尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-100",
+    "name": "Lesotho",
+    "aliases": [
+      "Lesotho"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-100--lesotho.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 100,
+    "source_member": "ppt/media/image95.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "莱索托",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-101",
+    "name": "Liberia",
+    "aliases": [
+      "Liberia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-101--liberia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 101,
+    "source_member": "ppt/media/image96.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "利比里亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-102",
+    "name": "Libya",
+    "aliases": [
+      "Libya"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-102--libya.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 102,
+    "source_member": "ppt/media/image97.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "利比亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-103",
+    "name": "Madagascar",
+    "aliases": [
+      "Madagascar"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-103--madagascar.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 103,
+    "source_member": "ppt/media/image98.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "马达加斯加",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-105",
+    "name": "Mali",
+    "aliases": [
+      "Mali"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-105--mali.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 105,
+    "source_member": "ppt/media/image100.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "马里",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-106",
+    "name": "Mauritania",
+    "aliases": [
+      "Mauritania"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-106--mauritania.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 106,
+    "source_member": "ppt/media/image101.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "毛里塔尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-107",
+    "name": "Morocco",
+    "aliases": [
+      "Morocco"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-107--morocco.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 107,
+    "source_member": "ppt/media/image102.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "摩洛哥",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-108",
+    "name": "Mozambique",
+    "aliases": [
+      "Mozambique"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-108--mozambique.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 108,
+    "source_member": "ppt/media/image103.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "莫桑比克",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-109",
+    "name": "Namibia",
+    "aliases": [
+      "Namibia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-109--namibia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 109,
+    "source_member": "ppt/media/image104.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "纳米比亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-110",
+    "name": "Niger",
+    "aliases": [
+      "Niger"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-110--niger.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 110,
+    "source_member": "ppt/media/image105.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "尼日尔",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-111",
+    "name": "Nigeria",
+    "aliases": [
+      "Nigeria"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-111--nigeria.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 111,
+    "source_member": "ppt/media/image106.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "尼日利亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-112",
+    "name": "Rwanda",
+    "aliases": [
+      "Rwanda"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-112--rwanda.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 112,
+    "source_member": "ppt/media/image107.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "卢旺达",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-113",
+    "name": "Senegal",
+    "aliases": [
+      "Senegal"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-113--senegal.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 113,
+    "source_member": "ppt/media/image108.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "塞内加尔",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-114",
+    "name": "Sierra Leone",
+    "aliases": [
+      "Sierra Leone"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-114--sierra-leone.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 114,
+    "source_member": "ppt/media/image109.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "塞拉利昂",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-115",
+    "name": "Somalia",
+    "aliases": [
+      "Somalia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-115--somalia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 115,
+    "source_member": "ppt/media/image110.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "索马里",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-116",
+    "name": "South Africa",
+    "aliases": [
+      "South Africa"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-116--south-africa.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 116,
+    "source_member": "ppt/media/image111.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "南非",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-117",
+    "name": "Sudan",
+    "aliases": [
+      "Sudan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-117--sudan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 117,
+    "source_member": "ppt/media/image112.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "苏丹",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-118",
+    "name": "Tanzania",
+    "aliases": [
+      "Tanzania"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-118--tanzania.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 118,
+    "source_member": "ppt/media/image113.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "坦桑尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-119",
+    "name": "Togo",
+    "aliases": [
+      "Togo"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-119--togo.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 119,
+    "source_member": "ppt/media/image114.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "多哥",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-120",
+    "name": "Tunisia",
+    "aliases": [
+      "Tunisia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-120--tunisia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 120,
+    "source_member": "ppt/media/image115.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "突尼斯",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-121",
+    "name": "Uganda",
+    "aliases": [
+      "Uganda"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-121--uganda.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 121,
+    "source_member": "ppt/media/image116.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "乌干达",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-122",
+    "name": "Zambia",
+    "aliases": [
+      "Zambia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-122--zambia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 122,
+    "source_member": "ppt/media/image117.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "赞比亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-123",
+    "name": "Zimbabwe",
+    "aliases": [
+      "Zimbabwe"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-123--zimbabwe.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 123,
+    "source_member": "ppt/media/image118.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "津巴布韦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-125",
+    "name": "Armenia",
+    "aliases": [
+      "Armenia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-125--armenia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 125,
+    "source_member": "ppt/media/image119.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "亚美尼亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-126",
+    "name": "Azerbaijan",
+    "aliases": [
+      "Azerbaijan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-126--azerbaijan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 126,
+    "source_member": "ppt/media/image120.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "阿塞拜疆",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-127",
+    "name": "Bahrain",
+    "aliases": [
+      "Bahrain"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-127--bahrain.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 127,
+    "source_member": "ppt/media/image121.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "巴林",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-128",
+    "name": "Georgia",
+    "aliases": [
+      "Georgia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-128--georgia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 128,
+    "source_member": "ppt/media/image122.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "格鲁吉亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-129",
+    "name": "Iran",
+    "aliases": [
+      "Iran"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-129--iran.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 129,
+    "source_member": "ppt/media/image123.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "伊朗",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-130",
+    "name": "Iraq",
+    "aliases": [
+      "Iraq"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-130--iraq.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 130,
+    "source_member": "ppt/media/image124.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "伊拉克",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-131",
+    "name": "Israel",
+    "aliases": [
+      "Israel"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-131--israel.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 131,
+    "source_member": "ppt/media/image125.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "以色列",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-132",
+    "name": "Jordan",
+    "aliases": [
+      "Jordan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-132--jordan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 132,
+    "source_member": "ppt/media/image126.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "约旦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-133",
+    "name": "Kuwait",
+    "aliases": [
+      "Kuwait"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-133--kuwait.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 133,
+    "source_member": "ppt/media/image127.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "科威特",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-134",
+    "name": "Lebanon",
+    "aliases": [
+      "Lebanon"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-134--lebanon.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 134,
+    "source_member": "ppt/media/image128.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "黎巴嫩",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-135",
+    "name": "Mongolia",
+    "aliases": [
+      "Mongolia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-135--mongolia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 135,
+    "source_member": "ppt/media/image129.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "蒙古",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-136",
+    "name": "Oman",
+    "aliases": [
+      "Oman"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-136--oman.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 136,
+    "source_member": "ppt/media/image130.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "阿曼",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-137",
+    "name": "Qatar",
+    "aliases": [
+      "Qatar"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-137--qatar.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 137,
+    "source_member": "ppt/media/image131.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "卡塔尔",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-138",
+    "name": "Saudi Arabia",
+    "aliases": [
+      "Saudi Arabia"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-138--saudi-arabia.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 138,
+    "source_member": "ppt/media/image132.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "沙特阿拉伯",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-139",
+    "name": "Syria",
+    "aliases": [
+      "Syria"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-139--syria.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 139,
+    "source_member": "ppt/media/image133.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "叙利亚",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-140",
+    "name": "Tajikistan",
+    "aliases": [
+      "Tajikistan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-140--tajikistan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 140,
+    "source_member": "ppt/media/image134.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "塔吉克斯坦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-141",
+    "name": "UAE",
+    "aliases": [
+      "UAE"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-141--uae.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 141,
+    "source_member": "ppt/media/image135.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "阿联酋",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-142",
+    "name": "Uzbekistan",
+    "aliases": [
+      "Uzbekistan"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-142--uzbekistan.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 142,
+    "source_member": "ppt/media/image136.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "乌兹别克斯坦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-143",
+    "name": "Yemen",
+    "aliases": [
+      "Yemen"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-143--yemen.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 143,
+    "source_member": "ppt/media/image137.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "也门",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-144",
+    "name": "Philippines",
+    "aliases": [
+      "Philippines"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-144--philippines.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 144,
+    "source_member": "ppt/media/image138.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "菲律宾",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-145",
+    "name": "Liechtenstein",
+    "aliases": [
+      "Liechtenstein"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-145--liechtenstein.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 145,
+    "source_member": "ppt/media/image139.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "列支敦士登",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-146",
+    "name": "Montenegro",
+    "aliases": [
+      "Montenegro"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-146--montenegro.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 146,
+    "source_member": "ppt/media/image140.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "黑山",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-i--slide-149",
+    "name": "Palestine",
+    "aliases": [
+      "Palestine"
+    ],
+    "group": "Flags",
+    "category": "Country Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-i--slide-149--palestine.png",
+    "source_file": "Flags/ClipArt-Flags I.pptx",
+    "source_slide": 149,
+    "source_member": "ppt/media/image143.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "巴勒斯坦",
+      "国旗"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-003",
+    "name": "Arab League",
+    "aliases": [
+      "Arab League"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-003--arab-league.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 3,
+    "source_member": "ppt/media/image1.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "阿拉伯国家联盟",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-004",
+    "name": "ASEAN",
+    "aliases": [
+      "ASEAN"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-004--asean.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 4,
+    "source_member": "ppt/media/image2.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "东盟",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-005",
+    "name": "Commonwealth",
+    "aliases": [
+      "Commonwealth"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-005--commonwealth.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 5,
+    "source_member": "ppt/media/image3.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "英联邦",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-006",
+    "name": "European Union",
+    "aliases": [
+      "European Union"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-006--european-union.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 6,
+    "source_member": "ppt/media/image4.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "欧盟",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-007",
+    "name": "FAO Food and Agriculture Organization Logo",
+    "aliases": [
+      "FAO Food and Agriculture Organization Logo"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-007--fao-food-and-agriculture-organization-logo.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 7,
+    "source_member": "ppt/media/image5.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "联合国粮农组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-008",
+    "name": "IAEA International Atomic Energy Agency",
+    "aliases": [
+      "IAEA International Atomic Energy Agency"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-008--iaea-international-atomic-energy-agency.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 8,
+    "source_member": "ppt/media/image6.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "国际原子能机构",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-009",
+    "name": "IHO International Hydrographic Organization",
+    "aliases": [
+      "IHO International Hydrographic Organization"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-009--iho-international-hydrographic-organization.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 9,
+    "source_member": "ppt/media/image7.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "国际海道测量组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-010",
+    "name": "NATO North Atlantic Treaty Organization",
+    "aliases": [
+      "NATO North Atlantic Treaty Organization"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-010--nato-north-atlantic-treaty-organization.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 10,
+    "source_member": "ppt/media/image8.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "北约",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-011",
+    "name": "OAS Organization of American States",
+    "aliases": [
+      "OAS Organization of American States"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-011--oas-organization-of-american-states.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 11,
+    "source_member": "ppt/media/image9.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "美洲国家组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-012-1",
+    "name": "African Union Since July 2002",
+    "aliases": [
+      "African Union Since July 2002",
+      "OAU Organization of African Unity 1963–2002"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-012--african-union-since-july-2002-1.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 12,
+    "source_member": "ppt/media/image10.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "非洲联盟",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-012-2",
+    "name": "OAU Organization of African Unity 1963–2002",
+    "aliases": [
+      "African Union Since July 2002",
+      "OAU Organization of African Unity 1963–2002"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-012--oau-organization-of-african-unity-19632002-2.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 12,
+    "source_member": "ppt/media/image11.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "非洲统一组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-013",
+    "name": "OPEC Organization of Petroleum Exporting Countries Logo",
+    "aliases": [
+      "OPEC Organization of Petroleum Exporting Countries Logo"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-013--opec-organization-of-petroleum-exporting-countries-logo.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 13,
+    "source_member": "ppt/media/image12.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "石油输出国组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-014",
+    "name": "OECD Organization for Economic Cooperation and Development",
+    "aliases": [
+      "OECD Organization for Economic Cooperation and Development"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-014--oecd-organization-for-economic-cooperation-and-development.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 14,
+    "source_member": "ppt/media/image13.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "经济合作与发展组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-015",
+    "name": "Olympics",
+    "aliases": [
+      "Olympics"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-015--olympics.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 15,
+    "source_member": "ppt/media/image14.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "奥林匹克",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-016",
+    "name": "UNESCO United Nations Educational, Scientific and Cultural Organization",
+    "aliases": [
+      "UNESCO United Nations Educational, Scientific and Cultural Organization"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-016--unesco-united-nations-educational-scientific-and-cultural-organization.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 16,
+    "source_member": "ppt/media/image15.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "联合国教科文组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-017",
+    "name": "UNICEF United Nations International Children's Emergency Fund",
+    "aliases": [
+      "UNICEF United Nations International Children's Emergency Fund"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-017--unicef-united-nations-international-children-s-emergency-fund.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 17,
+    "source_member": "ppt/media/image16.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "联合国儿童基金会",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-018",
+    "name": "UN United Nations",
+    "aliases": [
+      "UN United Nations"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-018--un-united-nations.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 18,
+    "source_member": "ppt/media/image17.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "联合国",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-019",
+    "name": "WHO World Health Organization",
+    "aliases": [
+      "WHO World Health Organization"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-019--who-world-health-organization.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 19,
+    "source_member": "ppt/media/image18.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "世界卫生组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-020",
+    "name": "WTO World Trade Organization Organisation Mondiale du Commerce Logo",
+    "aliases": [
+      "WTO World Trade Organization Organisation Mondiale du Commerce Logo"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-020--wto-world-trade-organization-organisation-mondiale-du-commerce-logo.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 20,
+    "source_member": "ppt/media/image19.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "世界贸易组织",
+      "组织旗帜"
+    ]
+  },
+  {
+    "id": "flags--clipart-flags-ii--slide-021",
+    "name": "WFP World Food Programme Logo",
+    "aliases": [
+      "WFP World Food Programme Logo"
+    ],
+    "group": "Flags",
+    "category": "Organization Flags",
+    "format": "png",
+    "path": "Flags/png/clipart-flags-ii--slide-021--wfp-world-food-programme-logo.png",
+    "source_file": "Flags/ClipArt-Flags II.pptx",
+    "source_slide": 21,
+    "source_member": "ppt/media/image20.png",
+    "name_status": "source_text_present_in_pptx",
+    "zh_tags": [
+      "世界粮食计划署",
+      "组织旗帜"
+    ]
+  }
+]

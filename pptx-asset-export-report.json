@@ -1,0 +1,28 @@
+{
+  "x_style": {
+    "x_svg_exported": 843,
+    "x_placeholder_rectangles_removed": 0,
+    "x_numberballs_exported": 10
+  },
+  "flags": {
+    "flag_png_exported": 159
+  },
+  "office": {
+    "office_svg_exported": 50
+  },
+  "lineking": {
+    "lineking_svg_indexed": 80,
+    "lineking_white_colours_normalised": 30
+  },
+  "standard_style_records_included": 1190,
+  "unified_asset_records": 2332,
+  "x_style_source_name_gaps": 843,
+  "notes": [
+    "X-style SVG files are extracted from the original embedded SVG source, not rasterised from slides.",
+    "Full-canvas white or transparent placeholder rectangles are removed only when they are not visible artwork.",
+    "X-style decks do not expose per-icon semantic names in their PowerPoint object names or alt text; their provenance is retained in source-name-gaps.json.",
+    "Flags are exported as the original embedded PNG data and retain slide text as name and aliases.",
+    "Office icons are split from their original SVG using the named export slices in the supplied Sketch source.",
+    "lineking icons use copies of the supplied standalone SVG files; white vector artwork is normalised to #444444 for visibility on the light interface."
+  ]
+}

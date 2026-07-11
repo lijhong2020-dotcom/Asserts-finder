@@ -1,0 +1,316 @@
+{
+  "decks": [
+    {
+      "deck": "Buildings_Infrastructures.pptx",
+      "slides": 31,
+      "slides_with_embedded_svg": 30,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Business.pptx",
+      "slides": 90,
+      "slides_with_embedded_svg": 89,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Finance.pptx",
+      "slides": 57,
+      "slides_with_embedded_svg": 56,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Food.pptx",
+      "slides": 50,
+      "slides_with_embedded_svg": 49,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Hands.pptx",
+      "slides": 16,
+      "slides_with_embedded_svg": 15,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Healthcare.pptx",
+      "slides": 33,
+      "slides_with_embedded_svg": 32,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Industry.pptx",
+      "slides": 53,
+      "slides_with_embedded_svg": 52,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Miscellaneous.pptx",
+      "slides": 128,
+      "slides_with_embedded_svg": 127,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Nature.pptx",
+      "slides": 50,
+      "slides_with_embedded_svg": 49,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Navigation_Numberballs.pptx",
+      "slides": 10,
+      "slides_with_embedded_svg": 0,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_INTELLIGENT_ELEMENT",
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "3243be2fb6f202866c4890b85278560e32c66286df56dcc36182e1d0fece93f0"
+      }
+    },
+    {
+      "deck": "Office.pptx",
+      "slides": 54,
+      "slides_with_embedded_svg": 53,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "People.pptx",
+      "slides": 93,
+      "slides_with_embedded_svg": 92,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Retail.pptx",
+      "slides": 20,
+      "slides_with_embedded_svg": 19,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Symbols.pptx",
+      "slides": 12,
+      "slides_with_embedded_svg": 11,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Technology_Digital.pptx",
+      "slides": 79,
+      "slides_with_embedded_svg": 78,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    },
+    {
+      "deck": "Transportation.pptx",
+      "slides": 92,
+      "slides_with_embedded_svg": 91,
+      "per_icon_alt_text": [],
+      "non_generic_shape_names": [],
+      "e4p_tag_keys": [
+        "EE4P_LANGUAGE_ID",
+        "EE4P_MASTERWIZARD_DRAFT",
+        "EE4P_MASTERWIZARD_MARGINS",
+        "EE4P_STRETCH",
+        "EE4P_STYLE_ID"
+      ],
+      "external_relationships": [],
+      "ole_object_hashes": {
+        "ppt/embeddings/oleObject1.bin": "25914e734bc849ba4eb37b38a40bca47d408cd6424605671ab7bd1a8178a3c1b",
+        "ppt/embeddings/oleObject2.bin": "20ef6603255924d4dc17f868b5b79baf7847f08854524e6dc1e29b05e14bdd2a"
+      }
+    }
+  ],
+  "conclusion": {
+    "semantic_name_map_found": false,
+    "embedded_svg_icon_slides": 843,
+    "per_icon_alt_text_entries": 0,
+    "non_generic_shape_name_entries": 0,
+    "unique_ole_object_payloads": 3,
+    "finding": "The PPTX files retain generic PowerPoint object names and E4P layout tags, but no per-icon E4P catalog ID or semantic English name. The duplicated OLE payloads are shared deck infrastructure, not icon metadata.",
+    "next_source_needed": "A catalog export, E4P library database, or a name-to-slide mapping from the E4P installation is needed to restore original X-style icon names exactly."
+  }
+}

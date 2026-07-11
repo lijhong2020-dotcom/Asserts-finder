@@ -1,0 +1,1477 @@
+[
+  {
+    "id": "lineking--android-brain",
+    "name": "Android Brain",
+    "aliases": [
+      "android-brain",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/android-brain.svg",
+    "source_file": "lineking-freebie/SVG/android-brain.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--art-tools",
+    "name": "Art Tools",
+    "aliases": [
+      "art-tools",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/art-tools.svg",
+    "source_file": "lineking-freebie/SVG/art-tools.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "工具"
+    ]
+  },
+  {
+    "id": "lineking--bag",
+    "name": "Bag",
+    "aliases": [
+      "bag",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/bag.svg",
+    "source_file": "lineking-freebie/SVG/bag.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "包袋"
+    ]
+  },
+  {
+    "id": "lineking--birdhouse",
+    "name": "Birdhouse",
+    "aliases": [
+      "birdhouse",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/birdhouse.svg",
+    "source_file": "lineking-freebie/SVG/birdhouse.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "鸟屋"
+    ]
+  },
+  {
+    "id": "lineking--book-write",
+    "name": "Book Write",
+    "aliases": [
+      "book-write",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/book-write.svg",
+    "source_file": "lineking-freebie/SVG/book-write.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--box",
+    "name": "Box",
+    "aliases": [
+      "box",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/box.svg",
+    "source_file": "lineking-freebie/SVG/box.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--cabinet",
+    "name": "Cabinet",
+    "aliases": [
+      "cabinet",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/cabinet.svg",
+    "source_file": "lineking-freebie/SVG/cabinet.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--calculator",
+    "name": "Calculator",
+    "aliases": [
+      "calculator",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/calculator.svg",
+    "source_file": "lineking-freebie/SVG/calculator.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "计算器"
+    ]
+  },
+  {
+    "id": "lineking--calendar",
+    "name": "Calendar",
+    "aliases": [
+      "calendar",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/calendar.svg",
+    "source_file": "lineking-freebie/SVG/calendar.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "日历"
+    ]
+  },
+  {
+    "id": "lineking--chemistry-tube",
+    "name": "Chemistry Tube",
+    "aliases": [
+      "chemistry-tube",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/chemistry-tube.svg",
+    "source_file": "lineking-freebie/SVG/chemistry-tube.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--chemistry-tubes",
+    "name": "Chemistry Tubes",
+    "aliases": [
+      "chemistry-tubes",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/chemistry-tubes.svg",
+    "source_file": "lineking-freebie/SVG/chemistry-tubes.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--compass",
+    "name": "Compass",
+    "aliases": [
+      "compass",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/compass.svg",
+    "source_file": "lineking-freebie/SVG/compass.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "指南针"
+    ]
+  },
+  {
+    "id": "lineking--control-backward",
+    "name": "Control Backward",
+    "aliases": [
+      "control-backward",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-backward.svg",
+    "source_file": "lineking-freebie/SVG/control-backward.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-eject",
+    "name": "Control Eject",
+    "aliases": [
+      "control-eject",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-eject.svg",
+    "source_file": "lineking-freebie/SVG/control-eject.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-first",
+    "name": "Control First",
+    "aliases": [
+      "control-first",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-first.svg",
+    "source_file": "lineking-freebie/SVG/control-first.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-forward",
+    "name": "Control Forward",
+    "aliases": [
+      "control-forward",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-forward.svg",
+    "source_file": "lineking-freebie/SVG/control-forward.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-last",
+    "name": "Control Last",
+    "aliases": [
+      "control-last",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-last.svg",
+    "source_file": "lineking-freebie/SVG/control-last.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-pause",
+    "name": "Control Pause",
+    "aliases": [
+      "control-pause",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-pause.svg",
+    "source_file": "lineking-freebie/SVG/control-pause.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-play",
+    "name": "Control Play",
+    "aliases": [
+      "control-play",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-play.svg",
+    "source_file": "lineking-freebie/SVG/control-play.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-stop",
+    "name": "Control Stop",
+    "aliases": [
+      "control-stop",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-stop.svg",
+    "source_file": "lineking-freebie/SVG/control-stop.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-volume-no",
+    "name": "Control Volume No",
+    "aliases": [
+      "control-volume-no",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-volume-no.svg",
+    "source_file": "lineking-freebie/SVG/control-volume-no.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--control-volume-yes",
+    "name": "Control Volume Yes",
+    "aliases": [
+      "control-volume-yes",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/control-volume-yes.svg",
+    "source_file": "lineking-freebie/SVG/control-volume-yes.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--crazy-weather",
+    "name": "Crazy Weather",
+    "aliases": [
+      "crazy-weather",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/crazy-weather.svg",
+    "source_file": "lineking-freebie/SVG/crazy-weather.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "天气"
+    ]
+  },
+  {
+    "id": "lineking--envelope-stats",
+    "name": "Envelope Stats",
+    "aliases": [
+      "envelope-stats",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/envelope-stats.svg",
+    "source_file": "lineking-freebie/SVG/envelope-stats.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--envelope",
+    "name": "Envelope",
+    "aliases": [
+      "envelope",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/envelope.svg",
+    "source_file": "lineking-freebie/SVG/envelope.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--field-basketball",
+    "name": "Field Basketball",
+    "aliases": [
+      "field-basketball",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/field-basketball.svg",
+    "source_file": "lineking-freebie/SVG/field-basketball.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--field-football",
+    "name": "Field Football",
+    "aliases": [
+      "field-football",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/field-football.svg",
+    "source_file": "lineking-freebie/SVG/field-football.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--field-tenis",
+    "name": "Field Tenis",
+    "aliases": [
+      "field-tenis",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/field-tenis.svg",
+    "source_file": "lineking-freebie/SVG/field-tenis.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "网球"
+    ]
+  },
+  {
+    "id": "lineking--filmstrip",
+    "name": "Filmstrip",
+    "aliases": [
+      "filmstrip",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/filmstrip.svg",
+    "source_file": "lineking-freebie/SVG/filmstrip.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--finger-click",
+    "name": "Finger Click",
+    "aliases": [
+      "finger-click",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/finger-click.svg",
+    "source_file": "lineking-freebie/SVG/finger-click.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--finger-zoom",
+    "name": "Finger Zoom",
+    "aliases": [
+      "finger-zoom",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/finger-zoom.svg",
+    "source_file": "lineking-freebie/SVG/finger-zoom.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "放大"
+    ]
+  },
+  {
+    "id": "lineking--fingers-click",
+    "name": "Fingers Click",
+    "aliases": [
+      "fingers-click",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/fingers-click.svg",
+    "source_file": "lineking-freebie/SVG/fingers-click.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--fingers-rotate",
+    "name": "Fingers Rotate",
+    "aliases": [
+      "fingers-rotate",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/fingers-rotate.svg",
+    "source_file": "lineking-freebie/SVG/fingers-rotate.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--fingers-zoom",
+    "name": "Fingers Zoom",
+    "aliases": [
+      "fingers-zoom",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/fingers-zoom.svg",
+    "source_file": "lineking-freebie/SVG/fingers-zoom.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "放大"
+    ]
+  },
+  {
+    "id": "lineking--glass-stats",
+    "name": "Glass Stats",
+    "aliases": [
+      "glass-stats",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/glass-stats.svg",
+    "source_file": "lineking-freebie/SVG/glass-stats.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "玻璃"
+    ]
+  },
+  {
+    "id": "lineking--hard-disks",
+    "name": "Hard Disks",
+    "aliases": [
+      "hard-disks",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/hard-disks.svg",
+    "source_file": "lineking-freebie/SVG/hard-disks.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--hook",
+    "name": "Hook",
+    "aliases": [
+      "hook",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/hook.svg",
+    "source_file": "lineking-freebie/SVG/hook.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--imac",
+    "name": "iMac",
+    "aliases": [
+      "imac",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/imac.svg",
+    "source_file": "lineking-freebie/SVG/imac.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "iMac"
+    ]
+  },
+  {
+    "id": "lineking--job-desktop",
+    "name": "Job Desktop",
+    "aliases": [
+      "job-desktop",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/job-desktop.svg",
+    "source_file": "lineking-freebie/SVG/job-desktop.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--job-laptop",
+    "name": "Job Laptop",
+    "aliases": [
+      "job-laptop",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/job-laptop.svg",
+    "source_file": "lineking-freebie/SVG/job-laptop.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--location-pin",
+    "name": "Location Pin",
+    "aliases": [
+      "location-pin",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/location-pin.svg",
+    "source_file": "lineking-freebie/SVG/location-pin.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--map",
+    "name": "Map",
+    "aliases": [
+      "map",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/map.svg",
+    "source_file": "lineking-freebie/SVG/map.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--microphone",
+    "name": "Microphone",
+    "aliases": [
+      "microphone",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/microphone.svg",
+    "source_file": "lineking-freebie/SVG/microphone.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "麦克风"
+    ]
+  },
+  {
+    "id": "lineking--newspaper",
+    "name": "Newspaper",
+    "aliases": [
+      "newspaper",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/newspaper.svg",
+    "source_file": "lineking-freebie/SVG/newspaper.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--notepad",
+    "name": "Notepad",
+    "aliases": [
+      "notepad",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/notepad.svg",
+    "source_file": "lineking-freebie/SVG/notepad.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--notes",
+    "name": "Notes",
+    "aliases": [
+      "notes",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/notes.svg",
+    "source_file": "lineking-freebie/SVG/notes.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-eight",
+    "name": "Number Eight",
+    "aliases": [
+      "number-eight",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-eight.svg",
+    "source_file": "lineking-freebie/SVG/number-eight.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-five",
+    "name": "Number Five",
+    "aliases": [
+      "number-five",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-five.svg",
+    "source_file": "lineking-freebie/SVG/number-five.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-four",
+    "name": "Number Four",
+    "aliases": [
+      "number-four",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-four.svg",
+    "source_file": "lineking-freebie/SVG/number-four.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-nine",
+    "name": "Number Nine",
+    "aliases": [
+      "number-nine",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-nine.svg",
+    "source_file": "lineking-freebie/SVG/number-nine.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-one",
+    "name": "Number One",
+    "aliases": [
+      "number-one",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-one.svg",
+    "source_file": "lineking-freebie/SVG/number-one.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-seven",
+    "name": "Number Seven",
+    "aliases": [
+      "number-seven",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-seven.svg",
+    "source_file": "lineking-freebie/SVG/number-seven.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-six",
+    "name": "Number Six",
+    "aliases": [
+      "number-six",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-six.svg",
+    "source_file": "lineking-freebie/SVG/number-six.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-ten",
+    "name": "Number Ten",
+    "aliases": [
+      "number-ten",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-ten.svg",
+    "source_file": "lineking-freebie/SVG/number-ten.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-three",
+    "name": "Number Three",
+    "aliases": [
+      "number-three",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-three.svg",
+    "source_file": "lineking-freebie/SVG/number-three.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--number-two",
+    "name": "Number Two",
+    "aliases": [
+      "number-two",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/number-two.svg",
+    "source_file": "lineking-freebie/SVG/number-two.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--presentation-arrow",
+    "name": "Presentation Arrow",
+    "aliases": [
+      "presentation-arrow",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/presentation-arrow.svg",
+    "source_file": "lineking-freebie/SVG/presentation-arrow.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "演示",
+      "箭头"
+    ]
+  },
+  {
+    "id": "lineking--presentation-article",
+    "name": "Presentation Article",
+    "aliases": [
+      "presentation-article",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/presentation-article.svg",
+    "source_file": "lineking-freebie/SVG/presentation-article.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "演示"
+    ]
+  },
+  {
+    "id": "lineking--price-tag",
+    "name": "Price Tag",
+    "aliases": [
+      "price-tag",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/price-tag.svg",
+    "source_file": "lineking-freebie/SVG/price-tag.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--probe",
+    "name": "Probe",
+    "aliases": [
+      "probe",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/probe.svg",
+    "source_file": "lineking-freebie/SVG/probe.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--ruler",
+    "name": "Ruler",
+    "aliases": [
+      "ruler",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/ruler.svg",
+    "source_file": "lineking-freebie/SVG/ruler.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--social-behance",
+    "name": "Social Behance",
+    "aliases": [
+      "social-behance",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-behance.svg",
+    "source_file": "lineking-freebie/SVG/social-behance.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交",
+      "Behance"
+    ]
+  },
+  {
+    "id": "lineking--social-dribbble",
+    "name": "Social Dribbble",
+    "aliases": [
+      "social-dribbble",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-dribbble.svg",
+    "source_file": "lineking-freebie/SVG/social-dribbble.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交"
+    ]
+  },
+  {
+    "id": "lineking--social-facebook",
+    "name": "Social Facebook",
+    "aliases": [
+      "social-facebook",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-facebook.svg",
+    "source_file": "lineking-freebie/SVG/social-facebook.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交",
+      "Facebook"
+    ]
+  },
+  {
+    "id": "lineking--social-googleplus",
+    "name": "Social Googleplus",
+    "aliases": [
+      "social-googleplus",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-googleplus.svg",
+    "source_file": "lineking-freebie/SVG/social-googleplus.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交"
+    ]
+  },
+  {
+    "id": "lineking--social-instagram",
+    "name": "Social Instagram",
+    "aliases": [
+      "social-instagram",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-instagram.svg",
+    "source_file": "lineking-freebie/SVG/social-instagram.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交"
+    ]
+  },
+  {
+    "id": "lineking--social-linkedin",
+    "name": "Social Linkedin",
+    "aliases": [
+      "social-linkedin",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-linkedin.svg",
+    "source_file": "lineking-freebie/SVG/social-linkedin.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交",
+      "LinkedIn"
+    ]
+  },
+  {
+    "id": "lineking--social-pinterest",
+    "name": "Social Pinterest",
+    "aliases": [
+      "social-pinterest",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-pinterest.svg",
+    "source_file": "lineking-freebie/SVG/social-pinterest.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交"
+    ]
+  },
+  {
+    "id": "lineking--social-twitter",
+    "name": "Social Twitter",
+    "aliases": [
+      "social-twitter",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-twitter.svg",
+    "source_file": "lineking-freebie/SVG/social-twitter.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交"
+    ]
+  },
+  {
+    "id": "lineking--social-vimeo",
+    "name": "Social Vimeo",
+    "aliases": [
+      "social-vimeo",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-vimeo.svg",
+    "source_file": "lineking-freebie/SVG/social-vimeo.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交"
+    ]
+  },
+  {
+    "id": "lineking--social-youtube",
+    "name": "Social Youtube",
+    "aliases": [
+      "social-youtube",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/social-youtube.svg",
+    "source_file": "lineking-freebie/SVG/social-youtube.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "社交",
+      "YouTube"
+    ]
+  },
+  {
+    "id": "lineking--stopwatch",
+    "name": "Stopwatch",
+    "aliases": [
+      "stopwatch",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/stopwatch.svg",
+    "source_file": "lineking-freebie/SVG/stopwatch.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--strategy",
+    "name": "Strategy",
+    "aliases": [
+      "strategy",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/strategy.svg",
+    "source_file": "lineking-freebie/SVG/strategy.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "战略"
+    ]
+  },
+  {
+    "id": "lineking--surround-system",
+    "name": "Surround System",
+    "aliases": [
+      "surround-system",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/surround-system.svg",
+    "source_file": "lineking-freebie/SVG/surround-system.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--target",
+    "name": "Target",
+    "aliases": [
+      "target",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/target.svg",
+    "source_file": "lineking-freebie/SVG/target.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--thumb-down",
+    "name": "Thumb Down",
+    "aliases": [
+      "thumb-down",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/thumb-down.svg",
+    "source_file": "lineking-freebie/SVG/thumb-down.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "向下"
+    ]
+  },
+  {
+    "id": "lineking--thumb-up",
+    "name": "Thumb Up",
+    "aliases": [
+      "thumb-up",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/thumb-up.svg",
+    "source_file": "lineking-freebie/SVG/thumb-up.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "向上"
+    ]
+  },
+  {
+    "id": "lineking--truck",
+    "name": "Truck",
+    "aliases": [
+      "truck",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/truck.svg",
+    "source_file": "lineking-freebie/SVG/truck.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "卡车"
+    ]
+  },
+  {
+    "id": "lineking--umbrella",
+    "name": "Umbrella",
+    "aliases": [
+      "umbrella",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/umbrella.svg",
+    "source_file": "lineking-freebie/SVG/umbrella.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标"
+    ]
+  },
+  {
+    "id": "lineking--watch",
+    "name": "Watch",
+    "aliases": [
+      "watch",
+      "lineking freebies",
+      "lineking"
+    ],
+    "group": "lineking",
+    "category": "lineking",
+    "format": "svg",
+    "path": "lineking-freebie/processed-svg/watch.svg",
+    "source_file": "lineking-freebie/SVG/watch.svg",
+    "name_status": "source_name_present_in_filename",
+    "zh_tags": [
+      "线条图标",
+      "手表"
+    ]
+  }
+]

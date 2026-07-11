@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "office--lock",
+    "name": "Lock",
+    "aliases": [
+      "lock",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/lock.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "lock",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 616.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "锁定"
+    ]
+  },
+  {
+    "id": "office--heart",
+    "name": "Heart",
+    "aliases": [
+      "heart",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/heart.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "heart",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 616.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "爱心"
+    ]
+  },
+  {
+    "id": "office--set",
+    "name": "Set",
+    "aliases": [
+      "set",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/set.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "set",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 528.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--cigar",
+    "name": "Cigar",
+    "aliases": [
+      "cigar",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/cigar.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "cigar",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 528.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--coffe",
+    "name": "Coffee",
+    "aliases": [
+      "coffe",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/coffe.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "coffe",
+    "source_coordinates": {
+      "x": 176.0,
+      "y": 528.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "咖啡"
+    ]
+  },
+  {
+    "id": "office--wine",
+    "name": "Wine",
+    "aliases": [
+      "wine",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/wine.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "wine",
+    "source_coordinates": {
+      "x": 264.0,
+      "y": 528.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "葡萄酒"
+    ]
+  },
+  {
+    "id": "office--cup",
+    "name": "Cup",
+    "aliases": [
+      "cup",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/cup.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "cup",
+    "source_coordinates": {
+      "x": 352.0,
+      "y": 528.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "杯子"
+    ]
+  },
+  {
+    "id": "office--card",
+    "name": "Card",
+    "aliases": [
+      "card",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/card.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "card",
+    "source_coordinates": {
+      "x": 440.0,
+      "y": 528.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "卡片"
+    ]
+  },
+  {
+    "id": "office--chat",
+    "name": "Chat",
+    "aliases": [
+      "chat",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/chat.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "chat",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 440.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--user-card",
+    "name": "User Card",
+    "aliases": [
+      "user_card",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/user-card.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "user_card",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 440.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "卡片"
+    ]
+  },
+  {
+    "id": "office--user",
+    "name": "User",
+    "aliases": [
+      "user",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/user.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "user",
+    "source_coordinates": {
+      "x": 176.0,
+      "y": 440.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--microvawe",
+    "name": "Microwave",
+    "aliases": [
+      "microvawe",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/microvawe.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "microvawe",
+    "source_coordinates": {
+      "x": 264.0,
+      "y": 440.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "微波炉"
+    ]
+  },
+  {
+    "id": "office--bin",
+    "name": "Bin",
+    "aliases": [
+      "bin",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/bin.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "bin",
+    "source_coordinates": {
+      "x": 352.0,
+      "y": 440.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--backpack",
+    "name": "Backpack",
+    "aliases": [
+      "backpack",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/backpack.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "backpack",
+    "source_coordinates": {
+      "x": 440.0,
+      "y": 440.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "背包"
+    ]
+  },
+  {
+    "id": "office--office",
+    "name": "Office",
+    "aliases": [
+      "office",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/office.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "office",
+    "source_coordinates": {
+      "x": 528.0,
+      "y": 440.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--pen",
+    "name": "Pen",
+    "aliases": [
+      "pen",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/pen.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "pen",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 352.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "钢笔"
+    ]
+  },
+  {
+    "id": "office--glasses",
+    "name": "Glasses",
+    "aliases": [
+      "glasses",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/glasses.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "glasses",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 352.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "眼镜"
+    ]
+  },
+  {
+    "id": "office--mail",
+    "name": "Mail",
+    "aliases": [
+      "mail",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/mail.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "mail",
+    "source_coordinates": {
+      "x": 176.0,
+      "y": 352.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--clip",
+    "name": "Clip",
+    "aliases": [
+      "clip",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/clip.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "clip",
+    "source_coordinates": {
+      "x": 264.0,
+      "y": 352.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--cloud",
+    "name": "Cloud",
+    "aliases": [
+      "cloud",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/cloud.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "cloud",
+    "source_coordinates": {
+      "x": 352.0,
+      "y": 352.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "云"
+    ]
+  },
+  {
+    "id": "office--graph",
+    "name": "Graph",
+    "aliases": [
+      "graph",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/graph.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "graph",
+    "source_coordinates": {
+      "x": 440.0,
+      "y": 352.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--ring",
+    "name": "Ring",
+    "aliases": [
+      "ring",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/ring.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "ring",
+    "source_coordinates": {
+      "x": 528.0,
+      "y": 352.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "戒指"
+    ]
+  },
+  {
+    "id": "office--zoom",
+    "name": "Zoom",
+    "aliases": [
+      "zoom",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/zoom.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "zoom",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 264.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "放大"
+    ]
+  },
+  {
+    "id": "office--watch",
+    "name": "Watch",
+    "aliases": [
+      "watch",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/watch.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "watch",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 264.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "手表"
+    ]
+  },
+  {
+    "id": "office--armchair",
+    "name": "Armchair",
+    "aliases": [
+      "armchair",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/armchair.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "armchair",
+    "source_coordinates": {
+      "x": 176.0,
+      "y": 264.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "扶手椅"
+    ]
+  },
+  {
+    "id": "office--blank",
+    "name": "Blank",
+    "aliases": [
+      "blank",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/blank.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "blank",
+    "source_coordinates": {
+      "x": 264.0,
+      "y": 264.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--note",
+    "name": "Note",
+    "aliases": [
+      "note",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/note.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "note",
+    "source_coordinates": {
+      "x": 352.0,
+      "y": 264.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "便签"
+    ]
+  },
+  {
+    "id": "office--note-2",
+    "name": "Note 2",
+    "aliases": [
+      "note_2",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/note-2.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "note_2",
+    "source_coordinates": {
+      "x": 440.0,
+      "y": 264.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "便签"
+    ]
+  },
+  {
+    "id": "office--pencil",
+    "name": "Pencil",
+    "aliases": [
+      "pencil",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/pencil.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "pencil",
+    "source_coordinates": {
+      "x": 528.0,
+      "y": 264.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "铅笔"
+    ]
+  },
+  {
+    "id": "office--camera",
+    "name": "Camera",
+    "aliases": [
+      "camera",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/camera.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "camera",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 176.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "相机"
+    ]
+  },
+  {
+    "id": "office--webcam",
+    "name": "Webcam",
+    "aliases": [
+      "webcam",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/webcam.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "webcam",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 176.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "网络摄像头"
+    ]
+  },
+  {
+    "id": "office--printer",
+    "name": "Printer",
+    "aliases": [
+      "printer",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/printer.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "printer",
+    "source_coordinates": {
+      "x": 176.0,
+      "y": 176.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "打印机"
+    ]
+  },
+  {
+    "id": "office--tablet",
+    "name": "Tablet",
+    "aliases": [
+      "tablet",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/tablet.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "tablet",
+    "source_coordinates": {
+      "x": 264.0,
+      "y": 176.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "平板"
+    ]
+  },
+  {
+    "id": "office--lamp",
+    "name": "Lamp",
+    "aliases": [
+      "lamp",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/lamp.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "lamp",
+    "source_coordinates": {
+      "x": 352.0,
+      "y": 176.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--socket",
+    "name": "Socket",
+    "aliases": [
+      "socket",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/socket.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "socket",
+    "source_coordinates": {
+      "x": 440.0,
+      "y": 176.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--lightbulb",
+    "name": "Lightbulb",
+    "aliases": [
+      "lightbulb",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/lightbulb.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "lightbulb",
+    "source_coordinates": {
+      "x": 528.0,
+      "y": 176.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "灯泡"
+    ]
+  },
+  {
+    "id": "office--apple-watch-1",
+    "name": "Apple Watch 1",
+    "aliases": [
+      "apple_watch_1",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/apple-watch-1.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "apple_watch_1",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 88.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "苹果",
+      "手表"
+    ]
+  },
+  {
+    "id": "office--apple-watch-2",
+    "name": "Apple Watch 2",
+    "aliases": [
+      "apple_watch_2",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/apple-watch-2.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "apple_watch_2",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 88.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "苹果",
+      "手表"
+    ]
+  },
+  {
+    "id": "office--apple-watch-3",
+    "name": "Apple Watch 3",
+    "aliases": [
+      "apple_watch_3",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/apple-watch-3.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "apple_watch_3",
+    "source_coordinates": {
+      "x": 176.0,
+      "y": 88.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "苹果",
+      "手表"
+    ]
+  },
+  {
+    "id": "office--mic",
+    "name": "Microphone",
+    "aliases": [
+      "mic",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/mic.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "mic",
+    "source_coordinates": {
+      "x": 264.0,
+      "y": 88.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "麦克风"
+    ]
+  },
+  {
+    "id": "office--mouse",
+    "name": "Mouse",
+    "aliases": [
+      "mouse",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/mouse.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "mouse",
+    "source_coordinates": {
+      "x": 352.0,
+      "y": 88.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "鼠标"
+    ]
+  },
+  {
+    "id": "office--gamepad",
+    "name": "Gamepad",
+    "aliases": [
+      "gamepad",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/gamepad.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "gamepad",
+    "source_coordinates": {
+      "x": 440.0,
+      "y": 88.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公"
+    ]
+  },
+  {
+    "id": "office--cable",
+    "name": "Cable",
+    "aliases": [
+      "cable",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/cable.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "cable",
+    "source_coordinates": {
+      "x": 528.0,
+      "y": 88.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "线缆"
+    ]
+  },
+  {
+    "id": "office--pc",
+    "name": "PC",
+    "aliases": [
+      "pc",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/pc.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "pc",
+    "source_coordinates": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "电脑"
+    ]
+  },
+  {
+    "id": "office--notebook",
+    "name": "Notebook",
+    "aliases": [
+      "notebook",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/notebook.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "notebook",
+    "source_coordinates": {
+      "x": 88.0,
+      "y": 0.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "笔记本"
+    ]
+  },
+  {
+    "id": "office--phone",
+    "name": "Phone",
+    "aliases": [
+      "phone",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/phone.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "phone",
+    "source_coordinates": {
+      "x": 176.0,
+      "y": 0.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "电话"
+    ]
+  },
+  {
+    "id": "office--pc-phone",
+    "name": "PC and Phone",
+    "aliases": [
+      "pc&phone",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/pc-phone.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "pc&phone",
+    "source_coordinates": {
+      "x": 264.0,
+      "y": 0.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "电脑",
+      "电话"
+    ]
+  },
+  {
+    "id": "office--player",
+    "name": "Player",
+    "aliases": [
+      "player",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/player.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "player",
+    "source_coordinates": {
+      "x": 352.0,
+      "y": 0.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "播放器"
+    ]
+  },
+  {
+    "id": "office--headphones",
+    "name": "Headphones",
+    "aliases": [
+      "headphones",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/headphones.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "headphones",
+    "source_coordinates": {
+      "x": 440.0,
+      "y": 0.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "耳机"
+    ]
+  },
+  {
+    "id": "office--speaker",
+    "name": "Speaker",
+    "aliases": [
+      "speaker",
+      "Office Icons",
+      "office"
+    ],
+    "group": "Office",
+    "category": "Office",
+    "format": "svg",
+    "path": "office-icons/svg/speaker.svg",
+    "source_file": "office-icons/Office_icons.svg",
+    "source_slice": "speaker",
+    "source_coordinates": {
+      "x": 528.0,
+      "y": 0.0,
+      "width": 44.0,
+      "height": 44.0
+    },
+    "name_status": "source_name_present_in_sketch",
+    "zh_tags": [
+      "办公",
+      "音箱"
+    ]
+  }
+]

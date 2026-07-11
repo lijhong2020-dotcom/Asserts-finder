@@ -1,0 +1,15 @@
+{
+  "total_svg": 1190,
+  "background_placeholder_policy": "PowerPoint outer AutoShape rectangles with no fill/no line are not exported. SVG backgrounds are transparent.",
+  "svg_files_containing_rect_elements": [
+    "Energy__Battery.svg",
+    "Miscellaneous__Bundle.svg",
+    "Miscellaneous__Unbundle.svg",
+    "Presentation__Two-column-Slide.svg"
+  ],
+  "note_on_rect_elements": "Remaining rect elements are part of icon artwork, not the outer placeholder background.",
+  "svg_files_containing_white_fill": [
+    "Technology__Augmented-Reality.svg"
+  ],
+  "note_on_white_fill": "White fill is preserved only when it is an internal icon detail, not a background rectangle."
+}
