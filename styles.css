@@ -552,7 +552,7 @@ a {
 
 .icon-library {
   display: grid;
-  grid-template-columns: 244px minmax(0, 1fr);
+  grid-template-columns: 280px minmax(0, 1fr);
   min-height: calc(100vh - 72px);
 }
 
@@ -610,6 +610,13 @@ a {
   font-weight: 600;
 }
 
+.group-item > span:nth-child(2) {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .group-item:hover {
   background: var(--surface-muted);
 }
@@ -620,9 +627,11 @@ a {
 }
 
 .group-item__count {
+  min-width: 32px;
   color: var(--muted);
   font-size: 11px;
   font-variant-numeric: tabular-nums;
+  text-align: right;
 }
 
 .group-row.is-active .group-item__count {

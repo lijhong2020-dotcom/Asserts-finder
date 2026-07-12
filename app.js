@@ -1,6 +1,15 @@
 const app = document.querySelector("#app");
 const toast = document.querySelector("#toast");
 
+const sharedTags = {
+  ready: false,
+  loadPromise: null,
+  refreshTimer: null,
+  warningShown: false,
+  migratedLocalOverrides: false,
+  lastError: "",
+};
+
 const iconPaths = {
   brand: '<path d="M4 15.5 10.5 4l3.1 5.4L17 3.5 22 12H11.5L9 16.5z"/><path d="M4 19h16"/>',
   logo: '<path d="M5 18.5h14"/><path d="m7.5 16.5 3.3-6 2.2 3.8 2.1-4 2.4 4.2"/><path d="M7 5.5h10"/>',
@@ -273,6 +282,7 @@ async function ensureAssets() {
   if (state.assets || state.assetLoading) return;
   if (Array.isArray(window.ASSET_INDEX)) {
     state.assets = window.ASSET_INDEX.filter((record) => record && record.id && record.path && record.format);
+    void initialiseSharedTags();
     return;
   }
   state.assetLoading = true;
@@ -282,6 +292,7 @@ async function ensureAssets() {
     if (!response.ok) throw new Error(`Asset index returned ${response.status}`);
     const records = await response.json();
     state.assets = records.filter((record) => record && record.id && record.path && record.format);
+    void initialiseSharedTags();
   } catch (error) {
     state.assetError = "The asset index could not be loaded. Run Asset Finder through a local web server, then refresh.";
     console.error(error);
@@ -324,11 +335,186 @@ function getAssetGroup(asset) {
   return state.icon.groupOverrides[asset.id] || asset.group;
 }
 
+function baseAssetTags(asset) {
+  return unique([...(asset.zh_tags || []), asset.category, getAssetGroup(asset), String(asset.format).toUpperCase()]);
+}
+
 function getAssetTags(asset) {
   const changes = state.icon.tagOverrides[asset.id] || { added: [], removed: [] };
-  const base = [...(asset.zh_tags || []), asset.category, getAssetGroup(asset), String(asset.format).toUpperCase()];
+  const base = baseAssetTags(asset);
   const removed = new Set((changes.removed || []).map(normalise));
   return unique([...base.filter((tag) => !removed.has(normalise(tag))), ...(changes.added || [])]);
+}
+
+function tagOverrideMapFromRows(rows) {
+  const overrides = {};
+  (rows || []).forEach((row) => {
+    const assetId = String(row.asset_id || "").trim();
+    const tag = String(row.tag || "").trim().replace(/\s+/g, " ");
+    const status = row.status === "removed" ? "removed" : row.status === "added" ? "added" : "";
+    if (!assetId || !tag || !status) return;
+    const changes = overrides[assetId] || { added: [], removed: [] };
+    if (status === "added") {
+      changes.added = unique([...(changes.added || []).filter((item) => normalise(item) !== normalise(tag)), tag]);
+      changes.removed = (changes.removed || []).filter((item) => normalise(item) !== normalise(tag));
+    } else {
+      changes.removed = unique([...(changes.removed || []).filter((item) => normalise(item) !== normalise(tag)), tag]);
+      changes.added = (changes.added || []).filter((item) => normalise(item) !== normalise(tag));
+    }
+    overrides[assetId] = changes;
+  });
+  return overrides;
+}
+
+function rowsFromTagOverrides(overrides) {
+  return Object.entries(overrides || {}).flatMap(([assetId, changes]) => {
+    const added = (changes.added || []).map((tag) => ({ assetId, tag, status: "added" }));
+    const removed = (changes.removed || []).map((tag) => ({ assetId, tag, status: "removed" }));
+    return [...added, ...removed]
+      .map((row) => ({
+        ...row,
+        tag: String(row.tag || "").trim().replace(/\s+/g, " "),
+      }))
+      .filter((row) => row.assetId && row.tag && normalise(row.tag));
+  });
+}
+
+async function migrateLocalTagOverrides(localOverrides) {
+  if (!sharedTags.ready || sharedTags.migratedLocalOverrides) return;
+  const rows = rowsFromTagOverrides(localOverrides);
+  sharedTags.migratedLocalOverrides = true;
+  if (!rows.length) return;
+  const payload = rows.map((row) => ({
+    assetId: String(row.assetId),
+    tag: row.tag.slice(0, 80),
+    status: row.status,
+  }));
+  await Promise.all(payload.map((row) => saveSharedTagRow(row.assetId, row.tag, row.status)));
+}
+
+async function loadSharedTagOverrides() {
+  if (!sharedTagConfig()) return false;
+  const localOverrides = state.icon.tagOverrides;
+  const data = await supabaseRest("rpc/asset_finder_list_tags", { method: "POST", body: {} });
+  if (!sharedTags.migratedLocalOverrides && !(data || []).length && rowsFromTagOverrides(localOverrides).length) {
+    await migrateLocalTagOverrides(localOverrides);
+    return loadSharedTagOverrides();
+  }
+  sharedTags.migratedLocalOverrides = true;
+  state.icon.tagOverrides = tagOverrideMapFromRows(data);
+  persistLibraryState();
+  refreshCurrentIconView();
+  return true;
+}
+
+function refreshCurrentIconView() {
+  if (currentRoute() === "/icons") updateIconResults();
+  else if (currentRoute().startsWith("/icons/")) {
+    const assetId = decodeURIComponent(currentRoute().slice("/icons/".length));
+    renderAssetDetail(assetId);
+  }
+}
+
+function sharedTagConfig() {
+  const config = window.ASSET_FINDER_SUPABASE || {};
+  const url = String(config.url || "").trim();
+  const publishableKey = String(config.publishableKey || "").trim();
+  const anonKey = String(config.anonKey || "").trim();
+  const apiKey = anonKey || publishableKey;
+  if (!url || !apiKey) return null;
+  return { url, apiKey, anonKey };
+}
+
+async function supabaseRest(path, options = {}) {
+  const config = sharedTagConfig();
+  if (!config) return null;
+  const authHeaders = config.anonKey ? { Authorization: `Bearer ${config.anonKey}` } : {};
+  const response = await fetch(`${config.url.replace(/\/$/, "")}/rest/v1/${path}`, {
+    method: options.method || "GET",
+    headers: {
+      apikey: config.apiKey,
+      ...authHeaders,
+      "Content-Type": "application/json",
+      ...(options.prefer ? { Prefer: options.prefer } : {}),
+    },
+    body: options.body ? JSON.stringify(options.body) : undefined,
+  });
+  if (!response.ok) {
+    const message = await response.text().catch(() => "");
+    throw new Error(`Supabase request failed (${response.status}). ${message}`);
+  }
+  if (response.status === 204) return null;
+  const text = await response.text();
+  return text ? JSON.parse(text) : null;
+}
+
+async function initialiseSharedTags() {
+  if (sharedTags.ready) return true;
+  if (sharedTags.loadPromise) return sharedTags.loadPromise;
+  const config = sharedTagConfig();
+  if (!config) return false;
+  sharedTags.loadPromise = (async () => {
+    sharedTags.ready = true;
+    await loadSharedTagOverrides();
+    if (!sharedTags.refreshTimer) {
+      sharedTags.refreshTimer = window.setInterval(() => {
+        loadSharedTagOverrides().catch((error) => console.warn("Could not poll shared tags", error));
+      }, 45000);
+    }
+    return true;
+  })().catch((error) => {
+    console.warn("Shared tag sync is not ready yet", error);
+    sharedTags.lastError = String(error?.message || error || "Unknown sync error");
+    sharedTags.ready = false;
+    sharedTags.loadPromise = null;
+    return false;
+  });
+  return sharedTags.loadPromise;
+}
+
+async function saveSharedTagRow(assetId, tag, status) {
+  const cleanedTag = String(tag || "").trim().replace(/\s+/g, " ");
+  if (!assetId || !cleanedTag || !normalise(cleanedTag)) return false;
+  await supabaseRest("rpc/asset_finder_set_tag", {
+    method: "POST",
+    body: {
+      p_asset_id: String(assetId),
+      p_tag: cleanedTag.slice(0, 80),
+      p_status: status,
+    },
+    prefer: "return=minimal",
+  });
+  return true;
+}
+
+async function saveSharedTagOverride(assetId, tag, status) {
+  const ready = await initialiseSharedTags();
+  if (!ready) return false;
+  return saveSharedTagRow(assetId, tag, status);
+}
+
+function queueSharedTagOverride(assetId, tag, status) {
+  void saveSharedTagOverride(assetId, tag, status)
+    .then((synced) => {
+      if (synced) {
+        sharedTags.lastError = "";
+        showToast("Tag synced.");
+        return;
+      }
+      if (sharedTags.lastError) {
+        showToast(`Tag saved locally. Sync failed: ${sharedTags.lastError.slice(0, 110)}`);
+        return;
+      }
+      if (!synced && !sharedTags.warningShown) {
+        sharedTags.warningShown = true;
+        showToast("Tag saved locally. Run the Supabase setup SQL to share it.");
+      }
+    })
+    .catch((error) => {
+      console.error(error);
+      sharedTags.lastError = String(error?.message || error || "Unknown sync error");
+      showToast(`Tag saved locally. Sync failed: ${sharedTags.lastError.slice(0, 110)}`);
+    });
 }
 
 function libraryGroups() {
@@ -487,7 +673,7 @@ function renderIconLibrary() {
           <div class="group-list">${groupRowsHtml()}</div>
           ${state.icon.customGroups.includes(state.icon.activeGroup) ? `<button class="button button--ghost button--small" type="button" data-action="rename-group" data-group="${escapeHtml(state.icon.activeGroup)}">Rename selected group</button>` : ""}
           <div class="sidebar-divider"></div>
-          <p class="sidebar-caption">Groups and edits are saved locally in this browser. Use tags to improve semantic search over time.</p>
+          <p class="sidebar-caption">Tags can sync through Supabase. Groups stay local in this browser.</p>
         </aside>
         <main class="library-content">
           <div class="library-toolbar">
@@ -828,7 +1014,7 @@ function deleteGroup(group) {
 
 function removeTag(asset, tag) {
   const changes = state.icon.tagOverrides[asset.id] || { added: [], removed: [] };
-  const baseTags = [asset.category, getAssetGroup(asset), String(asset.format).toUpperCase()];
+  const baseTags = baseAssetTags(asset);
   if ((changes.added || []).some((item) => normalise(item) === normalise(tag))) {
     changes.added = changes.added.filter((item) => normalise(item) !== normalise(tag));
   } else if (baseTags.some((item) => normalise(item) === normalise(tag))) {
@@ -837,6 +1023,7 @@ function removeTag(asset, tag) {
   state.icon.tagOverrides[asset.id] = changes;
   persistLibraryState();
   renderAssetDetail(asset.id);
+  queueSharedTagOverride(asset.id, tag, "removed");
 }
 
 function addTag(asset, tag) {
@@ -853,6 +1040,7 @@ function addTag(asset, tag) {
   state.icon.tagOverrides[asset.id] = changes;
   persistLibraryState();
   renderAssetDetail(asset.id);
+  queueSharedTagOverride(asset.id, cleaned, "added");
 }
 
 document.addEventListener("click", (event) => {
