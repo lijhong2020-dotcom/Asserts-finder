@@ -724,6 +724,38 @@ function tagHtml(asset, tag) {
   return `<span class="tag tag--removable">${escapeHtml(tag)}<button class="remove-tag" type="button" aria-label="Remove ${escapeHtml(tag)}" data-action="remove-tag" data-id="${escapeHtml(asset.id)}" data-tag="${escapeHtml(tag)}">${icon("x")}</button></span>`;
 }
 
+function matchingTagSuggestions(query, asset) {
+  const normalizedQuery = normalise(query);
+  if (!normalizedQuery) return [];
+  const currentTags = new Set(getAssetTags(asset).map(normalise));
+  const allTags = (state.assets || []).flatMap((item) => getAssetTags(item));
+  return unique(allTags)
+    .filter((tag) => !currentTags.has(normalise(tag)))
+    .filter((tag) => normalise(tag).includes(normalizedQuery))
+    .sort((left, right) => left.localeCompare(right))
+    .slice(0, 6);
+}
+
+function updateTagSuggestions(input) {
+  const form = input.closest("#tag-form");
+  const menu = form?.querySelector(".tag-suggestions");
+  const asset = (state.assets || []).find((item) => item.id === form?.dataset.id);
+  if (!form || !menu || !asset) return;
+  const suggestions = matchingTagSuggestions(input.value, asset);
+  if (!suggestions.length) {
+    menu.hidden = true;
+    menu.innerHTML = "";
+    return;
+  }
+  menu.hidden = false;
+  menu.innerHTML = suggestions
+    .map(
+      (tag) =>
+        `<button class="tag-suggestion" type="button" data-action="select-tag-suggestion" data-tag="${escapeHtml(tag)}">${escapeHtml(tag)}</button>`,
+    )
+    .join("");
+}
+
 function renderAssetDetail(assetId) {
   const asset = (state.assets || []).find((item) => item.id === assetId);
   if (!asset) {
@@ -748,7 +780,7 @@ function renderAssetDetail(assetId) {
             <dl class="metadata-list">
               <div class="metadata-item"><dt>Group</dt><dd><select class="group-select" data-action="change-asset-group" data-id="${escapeHtml(asset.id)}">${groups.map((group) => `<option value="${escapeHtml(group)}" ${getAssetGroup(asset) === group ? "selected" : ""}>${escapeHtml(group)}</option>`).join("")}</select></dd></div>
               <div class="metadata-item"><dt>Category</dt><dd>${escapeHtml(asset.category)}</dd></div>
-              <div class="metadata-item"><dt>Tags</dt><dd><div class="detail-tags">${tags.map((tag) => tagHtml(asset, tag)).join("")}</div><form class="tag-add" id="tag-form" data-id="${escapeHtml(asset.id)}"><input class="tag-add__input" name="tag" placeholder="Add tag" maxlength="48" /><button class="button button--small" type="submit">Add</button></form></dd></div>
+              <div class="metadata-item"><dt>Tags</dt><dd><div class="detail-tags">${tags.map((tag) => tagHtml(asset, tag)).join("")}</div><form class="tag-add" id="tag-form" data-id="${escapeHtml(asset.id)}" autocomplete="off"><div class="tag-add__field"><input class="tag-add__input" name="asset-tag" data-tag-input="true" placeholder="Add tag" maxlength="48" autocomplete="off" autocapitalize="off" spellcheck="false" /><div class="tag-suggestions" hidden></div></div><button class="button button--small" type="submit">Add</button></form></dd></div>
             </dl>
             <div class="detail-actions">
               <button class="button button--primary" type="button" data-action="copy-asset" data-id="${escapeHtml(asset.id)}">${icon("copy")}${copyLabel}</button>
@@ -1192,6 +1224,12 @@ document.addEventListener("click", (event) => {
   if (action === "remove-tag") {
     const asset = (state.assets || []).find((item) => item.id === id);
     if (asset) removeTag(asset, trigger.dataset.tag);
+    return;
+  }
+  if (action === "select-tag-suggestion") {
+    const form = trigger.closest("#tag-form");
+    const asset = (state.assets || []).find((item) => item.id === form?.dataset.id);
+    if (asset) addTag(asset, trigger.dataset.tag || "");
   }
 });
 
@@ -1214,7 +1252,24 @@ document.addEventListener("input", (event) => {
     state.icon.query = target.value;
     state.icon.visibleLimit = 48;
     updateIconResults();
+    return;
   }
+  if (target.matches("[data-tag-input]")) {
+    updateTagSuggestions(target);
+  }
+});
+
+document.addEventListener("focusin", (event) => {
+  const target = event.target;
+  if (target.matches("[data-tag-input]")) updateTagSuggestions(target);
+});
+
+document.addEventListener("focusout", (event) => {
+  const target = event.target;
+  if (!target.matches("[data-tag-input]")) return;
+  window.setTimeout(() => {
+    target.closest("#tag-form")?.querySelector(".tag-suggestions")?.setAttribute("hidden", "");
+  }, 120);
 });
 
 document.addEventListener("change", (event) => {
@@ -1234,8 +1289,9 @@ document.addEventListener("submit", (event) => {
   if (!form.matches("#tag-form")) return;
   event.preventDefault();
   const asset = (state.assets || []).find((item) => item.id === form.dataset.id);
-  const input = form.elements.tag;
+  const input = form.querySelector("[data-tag-input]");
   if (asset) addTag(asset, input.value);
+  if (input) input.value = "";
 });
 
 document.addEventListener("keydown", (event) => {
