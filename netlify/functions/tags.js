@@ -1,4 +1,4 @@
-const SUPABASE_URL = "https://qubumwoojyugbrjwbjx.supabase.co";
+const SUPABASE_URL = "https://qubumwoojyugbrjwjbjx.supabase.co";
 const SUPABASE_ANON_KEY =
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF1YnVtd29vanl1Z2JyandqYmp4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM3NjcyMjcsImV4cCI6MjA5OTM0MzIyN30.3PZPKQe1_D68jvHzJ1NGUArR0JpWT0L96rZ8UWJsSDs";
 const https = require("https");
