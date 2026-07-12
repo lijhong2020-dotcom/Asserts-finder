@@ -395,7 +395,7 @@ async function migrateLocalTagOverrides(localOverrides) {
 async function loadSharedTagOverrides() {
   if (!sharedTagConfig()) return false;
   const localOverrides = state.icon.tagOverrides;
-  const data = await supabaseRest("rpc/asset_finder_list_tags", { method: "POST", body: {} });
+  const data = await fetchSharedTags();
   if (!sharedTags.migratedLocalOverrides && !(data || []).length && rowsFromTagOverrides(localOverrides).length) {
     await migrateLocalTagOverrides(localOverrides);
     return loadSharedTagOverrides();
@@ -448,6 +448,24 @@ async function supabaseRest(path, options = {}) {
   return text ? JSON.parse(text) : null;
 }
 
+function sharedTagProxyUrl() {
+  if (window.location.protocol === "https:" && !["localhost", "127.0.0.1"].includes(window.location.hostname)) {
+    return "/.netlify/functions/tags";
+  }
+  return "";
+}
+
+async function fetchSharedTags() {
+  const proxyUrl = sharedTagProxyUrl();
+  if (!proxyUrl) return supabaseRest("rpc/asset_finder_list_tags", { method: "POST", body: {} });
+  const response = await fetch(proxyUrl, { method: "GET" });
+  if (!response.ok) {
+    const message = await response.text().catch(() => "");
+    throw new Error(`Tag proxy failed (${response.status}). ${message}`);
+  }
+  return response.json();
+}
+
 async function initialiseSharedTags() {
   if (sharedTags.ready) return true;
   if (sharedTags.loadPromise) return sharedTags.loadPromise;
@@ -475,6 +493,19 @@ async function initialiseSharedTags() {
 async function saveSharedTagRow(assetId, tag, status) {
   const cleanedTag = String(tag || "").trim().replace(/\s+/g, " ");
   if (!assetId || !cleanedTag || !normalise(cleanedTag)) return false;
+  const proxyUrl = sharedTagProxyUrl();
+  if (proxyUrl) {
+    const response = await fetch(proxyUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ assetId: String(assetId), tag: cleanedTag.slice(0, 80), status }),
+    });
+    if (!response.ok) {
+      const message = await response.text().catch(() => "");
+      throw new Error(`Tag proxy failed (${response.status}). ${message}`);
+    }
+    return true;
+  }
   await supabaseRest("rpc/asset_finder_set_tag", {
     method: "POST",
     body: {
