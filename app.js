@@ -1031,6 +1031,10 @@ async function copyAsset(assetId) {
       if (!svg) throw new Error("Bundled SVG content unavailable");
       await writeSvgToClipboard(svg);
       showToast("SVG copied as a vector. Paste it into PowerPoint.");
+    } else if (isFlagAsset(asset)) {
+      const artboard = await composeSelectedArtboard([asset]);
+      await writeSvgToClipboard(artboard);
+      showToast("Flag copied with its English label.");
     } else {
       const source = await getPngContent(asset);
       if (!source) throw new Error("Bundled PNG content unavailable");
@@ -1118,7 +1122,25 @@ function imageDimensions(source) {
   });
 }
 
-async function pngTileMarkup(png, asset, x, y, size) {
+function isFlagAsset(asset) {
+  return getAssetGroup(asset) === "Flags" || asset.group === "Flags" || String(asset.path || "").startsWith("Flags/");
+}
+
+function compactFlagLabel(value, limit = 28) {
+  const text = String(value || "").replace(/\s+/g, " ").trim();
+  return text.length > limit ? `${text.slice(0, limit - 1)}…` : text;
+}
+
+function flagLabelMarkup(asset, x, y, size) {
+  const en = asset.name || "Flag";
+  const centerX = x + size / 2;
+  const enText = compactFlagLabel(en, 32);
+  return `<text x="${centerX}" y="${y}" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="550" fill="#42526c">${escapeHtml(enText)}</text>`;
+}
+
+async function pngTileMarkup(png, asset, x, y, size, options = {}) {
+  const label = Boolean(options.label);
+  const imageSize = label ? Math.min(size, 112) : size;
   let dimensions = { width: size, height: size };
   try {
     dimensions = await imageDimensions(png);
@@ -1127,32 +1149,34 @@ async function pngTileMarkup(png, asset, x, y, size) {
   }
   const sourceWidth = Math.max(1, dimensions.width);
   const sourceHeight = Math.max(1, dimensions.height);
-  const scale = Math.min(size / sourceWidth, size / sourceHeight);
+  const scale = Math.min(imageSize / sourceWidth, imageSize / sourceHeight);
   const width = sourceWidth * scale;
   const height = sourceHeight * scale;
   const offsetX = x + (size - width) / 2;
-  const offsetY = y + (size - height) / 2;
-  return `<image href="${png}" x="${offsetX}" y="${offsetY}" width="${width}" height="${height}" />`;
+  const offsetY = y + (imageSize - height) / 2;
+  const image = `<image href="${png}" x="${offsetX}" y="${offsetY}" width="${width}" height="${height}" />`;
+  return label ? `<g>${image}${flagLabelMarkup(asset, x, y + imageSize + 14, size)}</g>` : image;
 }
 
 async function composeSelectedArtboard(assets) {
   const columns = Math.min(5, Math.max(1, Math.ceil(Math.sqrt(assets.length))));
   const cell = 144;
+  const rowHeight = assets.some(isFlagAsset) ? 174 : cell;
   const gutter = 18;
   const inset = 16;
   const rows = Math.ceil(assets.length / columns);
   const width = columns * cell + (columns - 1) * gutter + inset * 2;
-  const height = rows * cell + (rows - 1) * gutter + inset * 2;
+  const height = rows * rowHeight + (rows - 1) * gutter + inset * 2;
   const tiles = await Promise.all(
     assets.map(async (asset, index) => {
       const column = index % columns;
       const row = Math.floor(index / columns);
       const x = inset + column * (cell + gutter);
-      const y = inset + row * (cell + gutter);
+      const y = inset + row * (rowHeight + gutter);
       if (asset.format === "png") {
         const png = await getPngContent(asset);
         if (!png) throw new Error(`PNG content unavailable for ${asset.name}`);
-        return pngTileMarkup(png, asset, x, y, cell);
+        return pngTileMarkup(png, asset, x, y, cell, { label: isFlagAsset(asset) });
       }
       const svg = await getSvgContent(asset);
       if (!svg) throw new Error(`SVG content unavailable for ${asset.name}`);
