@@ -54,6 +54,70 @@ function unique(values) {
   return [...new Set(values.filter(Boolean))];
 }
 
+function fieldValues(asset, keys) {
+  return keys.flatMap((key) => {
+    const value = asset[key];
+    if (Array.isArray(value)) return value;
+    return value ? [value] : [];
+  });
+}
+
+function displayAssetName(asset) {
+  return asset.visual_name_en || asset.name;
+}
+
+const semanticQueryMap = {
+  time: ["time", "clock", "calendar", "schedule", "deadline", "timer", "stopwatch", "hourglass", "duration", "timeline", "gantt", "waiting", "efficiency", "process"],
+  "时间": ["时间", "时钟", "日历", "排期", "计划", "截止", "计时", "秒表", "沙漏", "周期", "时间线", "甘特图", "等待", "效率", "流程"],
+  schedule: ["schedule", "calendar", "plan", "planning", "deadline", "timeline", "gantt", "time"],
+  "排期": ["排期", "日程", "计划", "截止", "时间线", "甘特图", "时间"],
+  process: ["process", "workflow", "steps", "automation", "optimization", "efficiency", "timeline"],
+  "流程": ["流程", "步骤", "工作流", "自动化", "优化", "效率", "时间线"],
+  efficiency: ["efficiency", "productivity", "speed", "optimization", "time", "process"],
+  "效率": ["效率", "生产力", "速度", "优化", "时间", "流程"],
+};
+
+function queryTerms(query) {
+  const normalizedQuery = normalise(query);
+  if (!normalizedQuery) return [];
+  const expanded = [normalizedQuery];
+  Object.entries(semanticQueryMap).forEach(([key, values]) => {
+    if (normalizedQuery.includes(normalise(key))) expanded.push(...values.map(normalise));
+  });
+  return unique(expanded);
+}
+
+function assetSearchCorpus(asset) {
+  return [
+    asset.name,
+    ...(asset.aliases || []),
+    asset.visual_name_en,
+    asset.visual_name_zh,
+    getAssetGroup(asset),
+    asset.category,
+    ...getAssetTags(asset),
+    ...fieldValues(asset, ["semantic_tags_en", "semantic_tags_zh", "concepts_en", "concepts_zh"]),
+  ]
+    .join(" ")
+    .toLocaleLowerCase();
+}
+
+function assetSearchScore(asset, query) {
+  const normalizedQuery = normalise(query);
+  if (!normalizedQuery) return 0;
+  const directFields = [asset.name, displayAssetName(asset), ...(asset.aliases || [])].join(" ").toLocaleLowerCase();
+  const tagFields = getAssetTags(asset).join(" ").toLocaleLowerCase();
+  const conceptFields = fieldValues(asset, ["semantic_tags_en", "semantic_tags_zh", "concepts_en", "concepts_zh"]).join(" ").toLocaleLowerCase();
+  const terms = queryTerms(query);
+  if (directFields.includes(normalizedQuery)) return 100;
+  if (tagFields.includes(normalizedQuery)) return 80;
+  if (conceptFields.includes(normalizedQuery)) return 70;
+  if (terms.some((term) => directFields.includes(term))) return 55;
+  if (terms.some((term) => tagFields.includes(term))) return 45;
+  if (terms.some((term) => conceptFields.includes(term))) return 35;
+  return 0;
+}
+
 function readJson(key, fallback) {
   try {
     const value = localStorage.getItem(key);
@@ -336,7 +400,10 @@ function getAssetGroup(asset) {
 }
 
 function baseAssetTags(asset) {
-  return unique([...(asset.zh_tags || []), asset.category, getAssetGroup(asset), String(asset.format).toUpperCase()]);
+  return unique([
+    ...(asset.zh_tags || []),
+    ...fieldValues(asset, ["semantic_tags_zh"]),
+  ]);
 }
 
 function getAssetTags(asset) {
@@ -589,12 +656,14 @@ function filteredAssets() {
     .filter((asset) => !state.icon.activeCategory || asset.category === state.icon.activeCategory)
     .filter((asset) => {
       if (!query) return true;
-      const searchText = [asset.name, ...(asset.aliases || []), getAssetGroup(asset), asset.category, ...getAssetTags(asset)]
-        .join(" ")
-        .toLocaleLowerCase();
-      return searchText.includes(query);
+      const terms = queryTerms(query);
+      const searchText = assetSearchCorpus(asset);
+      return searchText.includes(query) || terms.some((term) => searchText.includes(term));
     })
-    .sort((a, b) => a.name.localeCompare(b.name));
+    .sort((a, b) => {
+      if (query) return assetSearchScore(b, query) - assetSearchScore(a, query) || displayAssetName(a).localeCompare(displayAssetName(b));
+      return displayAssetName(a).localeCompare(displayAssetName(b));
+    });
 }
 
 function groupRowsHtml() {
@@ -625,18 +694,19 @@ function assetCardHtml(asset) {
   const actionLabel = asset.format === "svg" ? "Copy SVG to PPT" : "Copy PNG";
   const previewClass = asset.format === "png" ? "asset-preview asset-preview--png" : "asset-preview";
   const selected = state.icon.selectedAssets.has(asset.id);
+  const assetName = displayAssetName(asset);
   return `
-    <article class="asset-card ${selected ? "is-selected" : ""}" tabindex="0" role="link" aria-label="Open ${escapeHtml(asset.name)} details" data-action="open-asset" data-id="${escapeHtml(asset.id)}">
-      <div class="${previewClass}"><img src="${escapeHtml(asset.path)}" alt="${escapeHtml(asset.name)}" loading="lazy" /></div>
+    <article class="asset-card ${selected ? "is-selected" : ""}" tabindex="0" role="link" aria-label="Open ${escapeHtml(assetName)} details" data-action="open-asset" data-id="${escapeHtml(asset.id)}">
+      <div class="${previewClass}"><img src="${escapeHtml(asset.path)}" alt="${escapeHtml(assetName)}" loading="lazy" /></div>
       <div class="asset-card__body">
         <div class="asset-card__title-row">
           <div>
-            <h2 class="asset-card__title">${escapeHtml(asset.name)}</h2>
+            <h2 class="asset-card__title">${escapeHtml(assetName)}</h2>
             <span class="asset-card__group">${escapeHtml(getAssetGroup(asset))}</span>
           </div>
           <div class="asset-card__actions">
-            <button class="copy-icon-button" type="button" title="${actionLabel}" aria-label="${actionLabel} ${escapeHtml(asset.name)}" data-action="copy-asset" data-id="${escapeHtml(asset.id)}">${icon("copy")}</button>
-            <button class="copy-icon-button" type="button" title="Download ${asset.format.toUpperCase()}" aria-label="Download ${escapeHtml(asset.name)}" data-action="download-asset" data-id="${escapeHtml(asset.id)}">${icon("download")}</button>
+            <button class="copy-icon-button" type="button" title="${actionLabel}" aria-label="${actionLabel} ${escapeHtml(assetName)}" data-action="copy-asset" data-id="${escapeHtml(asset.id)}">${icon("copy")}</button>
+            <button class="copy-icon-button" type="button" title="Download ${asset.format.toUpperCase()}" aria-label="Download ${escapeHtml(assetName)}" data-action="download-asset" data-id="${escapeHtml(asset.id)}">${icon("download")}</button>
           </div>
         </div>
         <div class="tag-row">${tags.map((tag, index) => `<span class="tag ${index ? "tag--neutral" : ""}">${escapeHtml(tag)}</span>`).join("")}</div>
@@ -656,7 +726,7 @@ function selectionDockHtml() {
   return `
     <aside class="selection-dock" aria-label="Selected assets">
       <div class="selection-dock__summary"><strong>${assets.length}</strong><span>selected</span></div>
-      <div class="selection-dock__assets">${assets.map((asset) => `<button class="selection-dock__preview" type="button" title="Remove ${escapeHtml(asset.name)} from selection" aria-label="Remove ${escapeHtml(asset.name)} from selection" data-action="remove-selected" data-id="${escapeHtml(asset.id)}"><img src="${escapeHtml(asset.path)}" alt="" /></button>`).join("")}</div>
+      <div class="selection-dock__assets">${assets.map((asset) => `<button class="selection-dock__preview" type="button" title="Remove ${escapeHtml(displayAssetName(asset))} from selection" aria-label="Remove ${escapeHtml(displayAssetName(asset))} from selection" data-action="remove-selected" data-id="${escapeHtml(asset.id)}"><img src="${escapeHtml(asset.path)}" alt="" /></button>`).join("")}</div>
       <span class="selection-dock__divider"></span>
       <button class="button button--primary button--small" type="button" data-action="copy-selected">${icon("copy")}Copy</button>
       <button class="button button--ghost button--small" type="button" data-action="download-selected">${icon("download")}Download</button>
@@ -691,6 +761,26 @@ function iconResultsHtml() {
     <div class="icon-grid">${body}</div>
     ${assets.length > shown.length ? `<div class="load-more-wrap"><button class="button" type="button" data-action="load-more">Load 48 more</button></div>` : ""}
     ${selectionDockHtml()}`;
+}
+
+function resetIconSearchScope() {
+  if (state.icon.activeGroup === "All assets" && !state.icon.activeCategory) return false;
+  state.icon.activeGroup = "All assets";
+  state.icon.activeCategory = "";
+  state.icon.visibleLimit = 48;
+  return true;
+}
+
+function autoLoadIconResults() {
+  if (currentRoute() !== "/icons" || !state.assets) return;
+  const results = document.querySelector("#icon-results");
+  if (!results) return;
+  const remaining = filteredAssets().length - state.icon.visibleLimit;
+  if (remaining <= 0) return;
+  const nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 520;
+  if (!nearBottom) return;
+  state.icon.visibleLimit += 48;
+  updateIconResults();
 }
 
 function renderIconLibrary() {
@@ -762,7 +852,8 @@ function renderAssetDetail(assetId) {
     app.innerHTML = `<div class="app-shell">${header()}<main class="detail-page"><a class="back-link" href="#/icons">${icon("arrowLeft")}Back to Icon Library</a><div class="empty-state"><div class="empty-state__inner"><p class="empty-state__title">Asset not found</p><p class="empty-state__body">Return to the library and choose another asset.</p></div></div></main></div>`;
     return;
   }
-  document.title = `${asset.name} · Asset Finder`;
+  const assetName = displayAssetName(asset);
+  document.title = `${assetName} · Asset Finder`;
   const groups = libraryGroups();
   const tags = getAssetTags(asset);
   const copyLabel = asset.format === "svg" ? "Copy SVG to PPT" : "Copy PNG";
@@ -773,18 +864,19 @@ function renderAssetDetail(assetId) {
       <main class="detail-page">
         <a class="back-link" href="#/icons">${icon("arrowLeft")}Back to Icon Library</a>
         <section class="detail-card">
-          <div class="detail-preview"><img src="${escapeHtml(asset.path)}" alt="${escapeHtml(asset.name)}" /></div>
+          <div class="detail-preview"><img src="${escapeHtml(asset.path)}" alt="${escapeHtml(assetName)}" /></div>
           <div class="detail-info">
             <p class="detail-info__eyebrow">${escapeHtml(asset.format)} asset</p>
-            <h1>${escapeHtml(asset.name)}</h1>
+            <h1>${escapeHtml(assetName)}</h1>
             <dl class="metadata-list">
               <div class="metadata-item"><dt>Group</dt><dd><select class="group-select" data-action="change-asset-group" data-id="${escapeHtml(asset.id)}">${groups.map((group) => `<option value="${escapeHtml(group)}" ${getAssetGroup(asset) === group ? "selected" : ""}>${escapeHtml(group)}</option>`).join("")}</select></dd></div>
               <div class="metadata-item"><dt>Category</dt><dd>${escapeHtml(asset.category)}</dd></div>
+              ${assetName !== asset.name ? `<div class="metadata-item"><dt>Original name</dt><dd>${escapeHtml(asset.name)}</dd></div>` : ""}
               <div class="metadata-item"><dt>Tags</dt><dd><div class="detail-tags">${tags.map((tag) => tagHtml(asset, tag)).join("")}</div><form class="tag-add" id="tag-form" data-id="${escapeHtml(asset.id)}" autocomplete="off"><div class="tag-add__field"><input class="tag-add__input" name="asset-tag" data-tag-input="true" placeholder="Add tag" maxlength="48" autocomplete="off" autocapitalize="off" spellcheck="false" /><div class="tag-suggestions" hidden></div></div><button class="button button--small" type="submit">Add</button></form></dd></div>
             </dl>
             <div class="detail-actions">
               <button class="button button--primary" type="button" data-action="copy-asset" data-id="${escapeHtml(asset.id)}">${icon("copy")}${copyLabel}</button>
-              <button class="copy-icon-button detail-download-button" type="button" title="Download ${asset.format.toUpperCase()}" aria-label="Download ${escapeHtml(asset.name)}" data-action="download-asset" data-id="${escapeHtml(asset.id)}">${icon("download")}</button>
+              <button class="copy-icon-button detail-download-button" type="button" title="Download ${asset.format.toUpperCase()}" aria-label="Download ${escapeHtml(assetName)}" data-action="download-asset" data-id="${escapeHtml(asset.id)}">${icon("download")}</button>
             </div>
             ${sourceNameGap ? `<p class="notice">${icon("info")}This X-style source has no per-icon semantic name stored in its PPTX. Add tags here to make it easier to find later.</p>` : ""}
           </div>
@@ -961,6 +1053,32 @@ function svgTileMarkup(svg, index, x, y, size) {
   return `<g id="asset-${index}" data-asset-id="${index}" transform="translate(${offsetX} ${offsetY}) scale(${scale}) translate(${-viewX} ${-viewY})" ${inheritedAttributes}>${inner}</g>`;
 }
 
+function imageDimensions(source) {
+  return new Promise((resolve, reject) => {
+    const image = new Image();
+    image.onload = () => resolve({ width: image.naturalWidth || image.width, height: image.naturalHeight || image.height });
+    image.onerror = reject;
+    image.src = source;
+  });
+}
+
+async function pngTileMarkup(png, asset, x, y, size) {
+  let dimensions = { width: size, height: size };
+  try {
+    dimensions = await imageDimensions(png);
+  } catch (error) {
+    console.warn(`Could not read PNG dimensions for ${asset.name}`, error);
+  }
+  const sourceWidth = Math.max(1, dimensions.width);
+  const sourceHeight = Math.max(1, dimensions.height);
+  const scale = Math.min(size / sourceWidth, size / sourceHeight);
+  const width = sourceWidth * scale;
+  const height = sourceHeight * scale;
+  const offsetX = x + (size - width) / 2;
+  const offsetY = y + (size - height) / 2;
+  return `<image href="${png}" x="${offsetX}" y="${offsetY}" width="${width}" height="${height}" />`;
+}
+
 async function composeSelectedArtboard(assets) {
   const columns = Math.min(5, Math.max(1, Math.ceil(Math.sqrt(assets.length))));
   const cell = 144;
@@ -978,7 +1096,7 @@ async function composeSelectedArtboard(assets) {
       if (asset.format === "png") {
         const png = await getPngContent(asset);
         if (!png) throw new Error(`PNG content unavailable for ${asset.name}`);
-        return `<image href="${png}" x="${x}" y="${y}" width="${cell}" height="${cell}" preserveAspectRatio="xMidYMid meet" />`;
+        return pngTileMarkup(png, asset, x, y, cell);
       }
       const svg = await getSvgContent(asset);
       if (!svg) throw new Error(`SVG content unavailable for ${asset.name}`);
@@ -1249,9 +1367,15 @@ document.addEventListener("input", (event) => {
     return;
   }
   if (target.matches("#icon-search")) {
+    const scopeChanged = resetIconSearchScope();
     state.icon.query = target.value;
     state.icon.visibleLimit = 48;
-    updateIconResults();
+    if (scopeChanged) {
+      renderIconLibrary();
+      window.setTimeout(() => document.querySelector("#icon-search")?.focus(), 0);
+    } else {
+      updateIconResults();
+    }
     return;
   }
   if (target.matches("[data-tag-input]")) {
@@ -1261,6 +1385,13 @@ document.addEventListener("input", (event) => {
 
 document.addEventListener("focusin", (event) => {
   const target = event.target;
+  if (target.matches("#icon-search")) {
+    if (resetIconSearchScope()) {
+      renderIconLibrary();
+      window.setTimeout(() => document.querySelector("#icon-search")?.focus(), 0);
+    }
+    return;
+  }
   if (target.matches("[data-tag-input]")) updateTagSuggestions(target);
 });
 
@@ -1305,5 +1436,6 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+window.addEventListener("scroll", autoLoadIconResults, { passive: true });
 window.addEventListener("hashchange", renderApp);
 renderApp();
