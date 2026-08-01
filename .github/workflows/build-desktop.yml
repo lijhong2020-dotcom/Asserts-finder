@@ -1,0 +1,34 @@
+name: Build Desktop App
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    name: Build Windows app
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Windows installer and portable app
+        run: npm run desktop:dist:win
+
+      - name: Upload desktop build
+        uses: actions/upload-artifact@v4
+        with:
+          name: asset-finder-windows
+          path: |
+            dist/*.exe
+            dist/*.blockmap
+            dist/latest.yml

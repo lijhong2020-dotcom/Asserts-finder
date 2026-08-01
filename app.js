@@ -75,6 +75,51 @@ const semanticQueryMap = {
   "流程": ["流程", "步骤", "工作流", "自动化", "优化", "效率", "时间线"],
   efficiency: ["efficiency", "productivity", "speed", "optimization", "time", "process"],
   "效率": ["效率", "生产力", "速度", "优化", "时间", "流程"],
+  food: ["food", "foods", "beverage", "drink", "restaurant", "meal", "snack", "fruit", "vegetable", "coffee"],
+  beverage: ["beverage", "drink", "food", "coffee", "beer", "wine", "cocktail"],
+  "食物": ["食物", "食品", "食品饮料", "餐饮", "饮料", "水果", "蔬菜", "咖啡", "啤酒", "葡萄酒"],
+  "食品": ["食品", "食物", "食品饮料", "餐饮", "饮料", "水果", "蔬菜", "咖啡", "啤酒", "葡萄酒"],
+  "餐饮": ["餐饮", "食品", "食物", "食品饮料", "饮料", "餐厅", "咖啡", "啤酒", "葡萄酒"],
+  finance: ["finance", "financial", "money", "cash", "bank", "banking", "investment", "budget", "cost", "payment"],
+  money: ["money", "finance", "cash", "bank", "payment", "cost", "budget"],
+  "金融": ["金融", "财务", "钱", "金钱", "现金", "银行", "投资", "预算", "成本", "支付"],
+  "财务": ["财务", "金融", "钱", "金钱", "现金", "银行", "投资", "预算", "成本", "支付"],
+  "钱": ["钱", "金钱", "现金", "金融", "财务", "银行", "支付", "成本"],
+  healthcare: ["healthcare", "health", "medical", "medicine", "hospital", "doctor", "care", "wellness"],
+  medical: ["medical", "healthcare", "health", "medicine", "hospital", "doctor", "care"],
+  "医疗": ["医疗", "医疗健康", "健康", "医院", "医生", "护理", "药", "医学"],
+  "健康": ["健康", "医疗", "医疗健康", "医院", "医生", "护理", "药", "医学"],
+  transportation: ["transportation", "transport", "traffic", "vehicle", "car", "truck", "train", "ship", "airplane", "mobility", "logistics", "delivery"],
+  transport: ["transport", "transportation", "traffic", "vehicle", "car", "truck", "train", "ship", "airplane", "logistics"],
+  "交通": ["交通", "交通运输", "运输", "车辆", "汽车", "卡车", "火车", "飞机", "船", "物流", "交付"],
+  "运输": ["运输", "交通", "交通运输", "车辆", "汽车", "卡车", "火车", "飞机", "船", "物流", "交付"],
+  "车": ["车", "车辆", "汽车", "卡车", "交通", "运输", "物流"],
+  technology: ["technology", "tech", "digital", "data", "software", "device", "cloud", "ai", "automation"],
+  digital: ["digital", "technology", "tech", "data", "software", "cloud", "automation"],
+  "科技": ["科技", "技术", "数字化", "数据", "软件", "设备", "云", "人工智能", "自动化"],
+  "技术": ["技术", "科技", "数字化", "数据", "软件", "设备", "云", "人工智能", "自动化"],
+  people: ["people", "person", "human", "team", "user", "employee", "worker", "role"],
+  person: ["person", "people", "human", "user", "employee", "worker", "role"],
+  "人": ["人", "人物", "人员", "团队", "用户", "员工", "工人", "角色"],
+  "人物": ["人物", "人", "人员", "团队", "用户", "员工", "工人", "角色"],
+  building: ["building", "buildings", "infrastructure", "house", "office", "factory", "facility", "city"],
+  infrastructure: ["infrastructure", "building", "facility", "city", "construction"],
+  "建筑": ["建筑", "楼", "房屋", "办公楼", "工厂", "设施", "城市", "基建"],
+  "基建": ["基建", "基础设施", "建筑", "设施", "城市", "建设"],
+  chart: ["chart", "graph", "analytics", "data", "dashboard", "metric", "kpi"],
+  data: ["data", "analytics", "chart", "dashboard", "metric", "digital"],
+  "图表": ["图表", "数据", "分析", "仪表盘", "指标", "曲线", "柱状图"],
+  "数据": ["数据", "分析", "图表", "仪表盘", "指标", "数字化"],
+  retail: ["retail", "store", "shopping", "commerce", "consumer", "customer"],
+  shopping: ["shopping", "retail", "store", "commerce", "consumer"],
+  "零售": ["零售", "门店", "购物", "商业", "消费", "客户"],
+  "购物": ["购物", "零售", "门店", "商业", "消费"],
+  energy: ["energy", "power", "electricity", "sustainability", "efficiency", "battery"],
+  "能源": ["能源", "电力", "电", "可持续", "效率", "电池"],
+  nature: ["nature", "environment", "sustainability", "tree", "water", "weather", "plant"],
+  environment: ["environment", "nature", "sustainability", "tree", "water", "weather"],
+  "自然": ["自然", "环境", "可持续", "树", "水", "天气", "植物"],
+  "环境": ["环境", "自然", "可持续", "树", "水", "天气"],
 };
 
 function queryTerms(query) {
@@ -82,7 +127,9 @@ function queryTerms(query) {
   if (!normalizedQuery) return [];
   const expanded = [normalizedQuery];
   Object.entries(semanticQueryMap).forEach(([key, values]) => {
-    if (normalizedQuery.includes(normalise(key))) expanded.push(...values.map(normalise));
+    if (normalizedQuery.includes(normalise(key))) {
+      expanded.push(...values.map(normalise).filter((term) => term.length > 1 || term === normalizedQuery));
+    }
   });
   return unique(expanded);
 }
@@ -928,6 +975,10 @@ function openSearches(kind, entries) {
 }
 
 async function writePngToClipboard(blob) {
+  if (window.assetFinderDesktop?.writePngToClipboard) {
+    await window.assetFinderDesktop.writePngToClipboard(await blob.arrayBuffer());
+    return;
+  }
   if (!navigator.clipboard?.write || !window.ClipboardItem) {
     throw new Error("This browser does not support image clipboard writes.");
   }
@@ -935,11 +986,16 @@ async function writePngToClipboard(blob) {
 }
 
 function svgClipboardSupported() {
+  if (window.assetFinderDesktop?.writeSvgToClipboard) return true;
   if (!navigator.clipboard?.write || !window.ClipboardItem) return false;
   return typeof window.ClipboardItem.supports !== "function" || window.ClipboardItem.supports("image/svg+xml");
 }
 
 async function writeSvgToClipboard(svg) {
+  if (window.assetFinderDesktop?.writeSvgToClipboard) {
+    await window.assetFinderDesktop.writeSvgToClipboard(svg);
+    return;
+  }
   if (!svgClipboardSupported()) {
     throw new Error("This browser does not support vector SVG clipboard writes.");
   }

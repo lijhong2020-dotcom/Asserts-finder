@@ -1,0 +1,50 @@
+{
+  "name": "asset-finder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop shell for Asset Finder.",
+  "author": "Jhong",
+  "main": "electron/main.js",
+  "scripts": {
+    "desktop": "electron .",
+    "desktop:pack": "electron-builder --dir",
+    "desktop:dist:win": "electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.assetfinder.desktop",
+    "productName": "Asset Finder",
+    "files": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "supabase-config.js",
+      "asset-index.js",
+      "asset-index.json",
+      "asset-svg-*.js",
+      "asset-png-flags.js",
+      "assets/**/*",
+      "Flags/png/**/*",
+      "X-style-Icons/svg/**/*",
+      "standar-style-Icons/svg/**/*",
+      "office-icons/svg/**/*",
+      "lineking-freebie/processed-svg/**/*",
+      "netlify/functions/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}
