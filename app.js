@@ -1135,7 +1135,7 @@ function flagLabelMarkup(asset, x, y, size) {
   const en = asset.name || "Flag";
   const centerX = x + size / 2;
   const enText = compactFlagLabel(en, 32);
-  return `<text x="${centerX}" y="${y}" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="550" fill="#42526c">${escapeHtml(enText)}</text>`;
+  return `<text x="${centerX}" y="${y}" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="550" fill="#42526c" stroke="none" style="background-color: transparent;">${escapeHtml(enText)}</text>`;
 }
 
 async function pngTileMarkup(png, asset, x, y, size, options = {}) {
@@ -1155,7 +1155,7 @@ async function pngTileMarkup(png, asset, x, y, size, options = {}) {
   const offsetX = x + (size - width) / 2;
   const offsetY = y + (imageSize - height) / 2;
   const image = `<image href="${png}" x="${offsetX}" y="${offsetY}" width="${width}" height="${height}" />`;
-  return label ? `<g>${image}${flagLabelMarkup(asset, x, y + imageSize + 14, size)}</g>` : image;
+  return label ? `${image}${flagLabelMarkup(asset, x, y + imageSize + 16, size)}` : image;
 }
 
 async function composeSelectedArtboard(assets) {
