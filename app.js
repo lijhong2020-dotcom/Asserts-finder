@@ -25,6 +25,7 @@ const iconPaths = {
   chevronRight: '<path d="m9 7 5 5-5 5"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   x: '<path d="m6 6 12 12M18 6 6 18"/>',
+  starOutline: '<path d="m12 3.7 2.36 4.78 5.27.77-3.81 3.71.9 5.24L12 15.73 7.28 18.2l.9-5.24-3.81-3.71 5.27-.77z"/>',
   star: '<path fill="currentColor" stroke="none" d="m12 3.7 2.36 4.78 5.27.77-3.81 3.71.9 5.24L12 15.73 7.28 18.2l.9-5.24-3.81-3.71 5.27-.77z"/>',
   folder: '<path d="M3.5 7A1.5 1.5 0 0 1 5 5.5h4l1.6 2H19a1.5 1.5 0 0 1 1.5 1.5v8.5A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z"/>',
   tag: '<path d="M4 12V5h7l8 8-7 7z"/><circle cx="8.5" cy="8.5" r="1"/>',
@@ -187,6 +188,7 @@ function persistLibraryState() {
   localStorage.setItem("asset-finder-group-overrides", JSON.stringify(state.icon.groupOverrides));
   localStorage.setItem("asset-finder-tags", JSON.stringify(state.icon.tagOverrides));
   localStorage.setItem("asset-finder-default-group", state.icon.defaultGroup);
+  localStorage.setItem("asset-finder-favorites", JSON.stringify([...state.icon.favoriteAssets]));
 }
 
 function createUtilityState() {
@@ -203,6 +205,7 @@ const state = {
   },
   icon: {
     query: "",
+    activeView: "library",
     activeGroup: readString("asset-finder-default-group", "All assets"),
     activeCategory: "",
     expandedGroups: new Set(),
@@ -211,6 +214,7 @@ const state = {
     groupOverrides: readJson("asset-finder-group-overrides", {}),
     tagOverrides: readJson("asset-finder-tags", {}),
     defaultGroup: readString("asset-finder-default-group", "All assets"),
+    favoriteAssets: new Set(readJson("asset-finder-favorites", [])),
     selectedAssets: new Set(),
   },
 };
@@ -699,6 +703,7 @@ function categoryRowsHtml(group) {
 function filteredAssets() {
   const query = normalise(state.icon.query);
   return (state.assets || [])
+    .filter((asset) => state.icon.activeView !== "favorites" || state.icon.favoriteAssets.has(asset.id))
     .filter((asset) => state.icon.activeGroup === "All assets" || getAssetGroup(asset) === state.icon.activeGroup)
     .filter((asset) => !state.icon.activeCategory || asset.category === state.icon.activeCategory)
     .filter((asset) => {
@@ -709,12 +714,34 @@ function filteredAssets() {
     })
     .sort((a, b) => {
       if (query) return assetSearchScore(b, query) - assetSearchScore(a, query) || displayAssetName(a).localeCompare(displayAssetName(b));
+      if (state.icon.activeView === "favorites") {
+        const order = [...state.icon.favoriteAssets];
+        return order.indexOf(a.id) - order.indexOf(b.id);
+      }
       return displayAssetName(a).localeCompare(displayAssetName(b));
     });
 }
 
+function assetNavigationHtml() {
+  const allActive = state.icon.activeView === "library" && state.icon.activeGroup === "All assets";
+  const favoritesActive = state.icon.activeView === "favorites";
+  return `
+    <div class="asset-nav-list">
+      <button class="asset-nav-item ${allActive ? "is-active" : ""}" type="button" data-action="filter-all-assets">
+        ${icon("layers")}
+        <span>All Assets</span>
+        <span class="asset-nav-item__count">${state.assets.length}</span>
+      </button>
+      <button class="asset-nav-item ${favoritesActive ? "is-active" : ""}" type="button" data-action="filter-favorites">
+        ${icon(favoritesActive ? "star" : "starOutline")}
+        <span>Favorites</span>
+        <span class="asset-nav-item__count" data-favorites-count>${state.icon.favoriteAssets.size}</span>
+      </button>
+    </div>`;
+}
+
 function groupRowsHtml() {
-  const groups = libraryGroups();
+  const groups = libraryGroups().filter((group) => group !== "All assets");
   return groups
     .map((group) => {
       const count = group === "All assets" ? state.assets.length : state.assets.filter((asset) => getAssetGroup(asset) === group).length;
@@ -722,7 +749,7 @@ function groupRowsHtml() {
       const expandable = canExpandGroup(group);
       const expanded = state.icon.expandedGroups.has(group);
       return `
-        <div class="group-row ${state.icon.activeGroup === group ? "is-active" : ""} ${state.icon.defaultGroup === group ? "is-default" : ""}">
+        <div class="group-row ${state.icon.activeView === "library" && state.icon.activeGroup === group ? "is-active" : ""} ${state.icon.defaultGroup === group ? "is-default" : ""}">
           <button class="group-item" type="button" data-action="filter-group" data-group="${escapeHtml(group)}">
             ${icon("folder")}
             <span>${escapeHtml(group)}</span>
@@ -741,10 +768,14 @@ function assetCardHtml(asset) {
   const actionLabel = asset.format === "svg" ? "Copy SVG to PPT" : "Copy PNG";
   const previewClass = asset.format === "png" ? "asset-preview asset-preview--png" : "asset-preview";
   const selected = state.icon.selectedAssets.has(asset.id);
+  const favorite = state.icon.favoriteAssets.has(asset.id);
   const assetName = displayAssetName(asset);
   return `
     <article class="asset-card ${selected ? "is-selected" : ""}" tabindex="0" role="link" aria-label="Open ${escapeHtml(assetName)} details" data-action="open-asset" data-id="${escapeHtml(asset.id)}">
-      <div class="${previewClass}"><img src="${escapeHtml(asset.path)}" alt="${escapeHtml(assetName)}" loading="lazy" /></div>
+      <div class="${previewClass}">
+        <button class="favorite-button ${favorite ? "is-favorite" : ""}" type="button" title="${favorite ? "Remove from favorites" : "Add to favorites"}" aria-label="${favorite ? "Remove" : "Add"} ${escapeHtml(assetName)} ${favorite ? "from" : "to"} favorites" aria-pressed="${favorite}" data-action="toggle-favorite" data-id="${escapeHtml(asset.id)}">${icon(favorite ? "star" : "starOutline")}</button>
+        <img src="${escapeHtml(asset.path)}" alt="${escapeHtml(assetName)}" loading="lazy" />
+      </div>
       <div class="asset-card__body">
         <div class="asset-card__title-row">
           <div>
@@ -784,17 +815,22 @@ function selectionDockHtml() {
 function iconResultsHtml() {
   const assets = filteredAssets();
   const shown = assets.slice(0, state.icon.visibleLimit);
-  const currentGroup = state.icon.activeGroup;
+  const currentGroup = state.icon.activeView === "favorites"
+    ? "Favorites"
+    : state.icon.activeGroup === "All assets"
+      ? "All Assets"
+      : state.icon.activeGroup;
   const currentCategory = state.icon.activeCategory;
   const heading = currentCategory ? `${currentGroup} / ${currentCategory}` : currentGroup;
   let body;
   if (!assets.length) {
+    const isEmptyFavorites = state.icon.activeView === "favorites" && !state.icon.query;
     body = `
       <div class="empty-state library-empty">
         <div class="empty-state__inner">
-          <div class="empty-state__icon">${icon("search")}</div>
-          <p class="empty-state__title">No matching assets</p>
-          <p class="empty-state__body">Try a different name, tag, group, or category.</p>
+          <div class="empty-state__icon">${icon(isEmptyFavorites ? "starOutline" : "search")}</div>
+          <p class="empty-state__title">${isEmptyFavorites ? "No favorites yet" : "No matching assets"}</p>
+          <p class="empty-state__body">${isEmptyFavorites ? "Use the star on any asset card to keep it here for quick access." : "Try a different name, tag, group, or category."}</p>
         </div>
       </div>`;
   } else {
@@ -811,7 +847,8 @@ function iconResultsHtml() {
 }
 
 function resetIconSearchScope() {
-  if (state.icon.activeGroup === "All assets" && !state.icon.activeCategory) return false;
+  if (state.icon.activeView === "library" && state.icon.activeGroup === "All assets" && !state.icon.activeCategory) return false;
+  state.icon.activeView = "library";
   state.icon.activeGroup = "All assets";
   state.icon.activeCategory = "";
   state.icon.visibleLimit = 48;
@@ -837,11 +874,14 @@ function renderIconLibrary() {
     ? `
       <div class="icon-library">
         <aside class="library-sidebar" aria-label="Icon groups">
+          <div class="sidebar-title-row"><p class="sidebar-label">Assets</p></div>
+          ${assetNavigationHtml()}
+          <div class="sidebar-section-divider"></div>
           <div class="sidebar-title-row"><p class="sidebar-label">Icon Groups</p><button class="button button--ghost button--small" type="button" data-action="add-group">${icon("plus")} Add</button></div>
           <div class="group-list">${groupRowsHtml()}</div>
-          ${state.icon.customGroups.includes(state.icon.activeGroup) ? `<button class="button button--ghost button--small" type="button" data-action="rename-group" data-group="${escapeHtml(state.icon.activeGroup)}">Rename selected group</button>` : ""}
+          ${state.icon.activeView === "library" && state.icon.customGroups.includes(state.icon.activeGroup) ? `<button class="button button--ghost button--small" type="button" data-action="rename-group" data-group="${escapeHtml(state.icon.activeGroup)}">Rename selected group</button>` : ""}
           <div class="sidebar-divider"></div>
-          <p class="sidebar-caption">Tags can sync through Supabase. Groups stay local in this browser.</p>
+          <p class="sidebar-caption">Tags can sync through Supabase. Favorites and groups stay local in this browser.</p>
         </aside>
         <main class="library-content">
           <div class="library-toolbar">
@@ -903,6 +943,7 @@ function renderAssetDetail(assetId) {
   document.title = `${assetName} · Asset Finder`;
   const groups = libraryGroups();
   const tags = getAssetTags(asset);
+  const favorite = state.icon.favoriteAssets.has(asset.id);
   const copyLabel = asset.format === "svg" ? "Copy SVG to PPT" : "Copy PNG";
   const sourceNameGap = asset.name_status === "source_name_missing_in_pptx";
   app.innerHTML = `
@@ -924,6 +965,7 @@ function renderAssetDetail(assetId) {
             <div class="detail-actions">
               <button class="button button--primary" type="button" data-action="copy-asset" data-id="${escapeHtml(asset.id)}">${icon("copy")}${copyLabel}</button>
               <button class="copy-icon-button detail-download-button" type="button" title="Download ${asset.format.toUpperCase()}" aria-label="Download ${escapeHtml(assetName)}" data-action="download-asset" data-id="${escapeHtml(asset.id)}">${icon("download")}</button>
+              <button class="copy-icon-button detail-favorite-button ${favorite ? "is-favorite" : ""}" type="button" title="${favorite ? "Remove from favorites" : "Add to favorites"}" aria-label="${favorite ? "Remove" : "Add"} ${escapeHtml(assetName)} ${favorite ? "from" : "to"} favorites" aria-pressed="${favorite}" data-action="toggle-favorite" data-id="${escapeHtml(asset.id)}">${icon(favorite ? "star" : "starOutline")}</button>
             </div>
             ${sourceNameGap ? `<p class="notice">${icon("info")}This X-style source has no per-icon semantic name stored in its PPTX. Add tags here to make it easier to find later.</p>` : ""}
           </div>
@@ -1218,6 +1260,27 @@ function toggleAssetSelection(assetId) {
   updateIconResults();
 }
 
+function toggleFavorite(assetId) {
+  const asset = (state.assets || []).find((item) => item.id === assetId);
+  if (!asset) return;
+  const wasFavorite = state.icon.favoriteAssets.has(assetId);
+  if (wasFavorite) {
+    state.icon.favoriteAssets.delete(assetId);
+  } else {
+    state.icon.favoriteAssets = new Set([assetId, ...state.icon.favoriteAssets]);
+  }
+  persistLibraryState();
+  if (currentRoute() === "/icons") {
+    document.querySelectorAll("[data-favorites-count]").forEach((count) => {
+      count.textContent = state.icon.favoriteAssets.size;
+    });
+    updateIconResults();
+  } else {
+    renderAssetDetail(assetId);
+  }
+  showToast(wasFavorite ? `${displayAssetName(asset)} removed from favorites.` : `${displayAssetName(asset)} added to favorites.`);
+}
+
 let toastTimer;
 function showToast(message) {
   toast.textContent = message;
@@ -1235,6 +1298,7 @@ function addGroup() {
     return;
   }
   state.icon.customGroups.push(cleaned);
+  state.icon.activeView = "library";
   state.icon.activeGroup = cleaned;
   state.icon.activeCategory = "";
   persistLibraryState();
@@ -1255,6 +1319,7 @@ function renameGroup(group) {
   });
   if (state.icon.defaultGroup === group) state.icon.defaultGroup = cleaned;
   state.icon.activeGroup = cleaned;
+  state.icon.activeView = "library";
   state.icon.activeCategory = "";
   persistLibraryState();
   renderApp();
@@ -1268,6 +1333,7 @@ function deleteGroup(group) {
   });
   if (state.icon.defaultGroup === group) state.icon.defaultGroup = "All assets";
   state.icon.activeGroup = "All assets";
+  state.icon.activeView = "library";
   state.icon.activeCategory = "";
   persistLibraryState();
   renderApp();
@@ -1347,9 +1413,26 @@ document.addEventListener("click", (event) => {
     return;
   }
   if (action === "filter-group") {
+    state.icon.activeView = "library";
     state.icon.activeGroup = group;
     state.icon.activeCategory = "";
     if (canExpandGroup(group)) state.icon.expandedGroups.add(group);
+    state.icon.visibleLimit = 48;
+    renderApp();
+    return;
+  }
+  if (action === "filter-all-assets") {
+    state.icon.activeView = "library";
+    state.icon.activeGroup = "All assets";
+    state.icon.activeCategory = "";
+    state.icon.visibleLimit = 48;
+    renderApp();
+    return;
+  }
+  if (action === "filter-favorites") {
+    state.icon.activeView = "favorites";
+    state.icon.activeGroup = "All assets";
+    state.icon.activeCategory = "";
     state.icon.visibleLimit = 48;
     renderApp();
     return;
@@ -1361,6 +1444,7 @@ document.addEventListener("click", (event) => {
     return;
   }
   if (action === "filter-category") {
+    state.icon.activeView = "library";
     state.icon.activeGroup = group;
     state.icon.activeCategory = trigger.dataset.category || "";
     state.icon.expandedGroups.add(group);
@@ -1417,6 +1501,11 @@ document.addEventListener("click", (event) => {
   if (action === "download-asset") {
     event.stopPropagation();
     downloadAsset(id);
+    return;
+  }
+  if (action === "toggle-favorite") {
+    event.stopPropagation();
+    toggleFavorite(id);
     return;
   }
   if (action === "remove-tag") {
