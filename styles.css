@@ -351,6 +351,26 @@ a {
   border-bottom: 1px solid var(--border);
 }
 
+.status-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.select-all-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted-dark);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.select-all-control:has(.check:disabled) {
+  cursor: default;
+}
+
 .status-pair {
   display: flex;
   align-items: baseline;
@@ -417,6 +437,17 @@ a {
   border-left: 1.8px solid currentColor;
   content: "";
   transform: rotate(-45deg);
+}
+
+.check:indeterminate {
+  border-color: var(--primary);
+  background: var(--primary);
+}
+
+.check:indeterminate::after {
+  width: 8px;
+  border-top: 2px solid #fff;
+  content: "";
 }
 
 .edit-name {

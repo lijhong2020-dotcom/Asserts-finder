@@ -297,7 +297,7 @@ function utilityDefinition(kind) {
 
 function parseEntries(raw) {
   const chunks = String(raw || "")
-    .split(/(?:\r?\n|[,，;；\t|]+|\s\/\s)/g)
+    .split(/(?:\r\n|[\r\n,，、;；\t|/／\\•●]+|[ \u00a0]{2,}|\u3000+)/g)
     .map((item) => item.trim().replace(/\s+/g, " "))
     .filter(Boolean);
   const seen = new Set();
@@ -351,17 +351,34 @@ function utilityResultsHtml(kind) {
 
   return `
     <div class="status-bar">
-      <div class="status-pair"><span class="status-label">Detected</span><span class="status-value">${detected}</span></div>
-      <div class="status-pair"><span class="status-label">Selected</span><span class="status-value">${selected}</span></div>
+      <div class="status-left">
+        <label class="select-all-control"><input class="check" type="checkbox" data-action="select-all" data-kind="${kind}" aria-label="Select all entries" ${detected ? "" : "disabled"} ${detected && selected === detected ? "checked" : ""}/>All</label>
+        <div class="status-pair"><span class="status-label">Detected</span><span class="status-value">${detected}</span></div>
+      </div>
+      <div class="status-pair"><span class="status-label">Selected</span><span class="status-value" data-selected-count>${selected}</span></div>
     </div>
     <div class="result-list">${list}</div>
     <div class="utility-actions">
       <div class="action-left">
-        <button class="button button--ghost" type="button" data-action="select-all" data-kind="${kind}" ${detected ? "" : "disabled"}>${selected === detected && detected ? "Clear selection" : "Select all"}</button>
-        <button class="button button--ghost" type="button" data-action="clear-utility" data-kind="${kind}" ${detected ? "" : "disabled"}>Clear</button>
+        <button class="button button--ghost" type="button" data-action="clear-selection" data-kind="${kind}" title="Uncheck selected rows" aria-label="Uncheck selected rows" ${selected ? "" : "disabled"}>Clear</button>
       </div>
-      <button class="button button--primary" type="button" data-action="open-selected" data-kind="${kind}" ${selected ? "" : "disabled"}>Open Selected ${icon("open")}</button>
+      <button class="button button--primary" type="button" data-action="open-selected" data-kind="${kind}" title="Open selected searches" ${selected ? "" : "disabled"}>Open ${icon("open")}</button>
     </div>`;
+}
+
+function updateUtilitySelection(kind) {
+  const container = document.querySelector("#utility-results");
+  if (!container || currentRoute() !== `/${kind}`) return;
+  const utility = state.utility[kind];
+  const selected = utility.selected.size;
+  const detected = utility.results.length;
+  container.querySelector("[data-selected-count]").textContent = selected;
+  const allCheckbox = container.querySelector('[data-action="select-all"]');
+  allCheckbox.disabled = !detected;
+  allCheckbox.checked = !!detected && selected === detected;
+  allCheckbox.indeterminate = selected > 0 && selected < detected;
+  container.querySelector('[data-action="clear-selection"]').disabled = !selected;
+  container.querySelector('[data-action="open-selected"]').disabled = !selected;
 }
 
 function renderUtility(kind) {
@@ -384,13 +401,14 @@ function renderUtility(kind) {
                 <button class="segment ${utility.engine === "google" ? "is-active" : ""}" type="button" data-action="engine" data-kind="${kind}" data-engine="google">Google</button>
                 <button class="segment ${utility.engine === "baidu" ? "is-active" : ""}" type="button" data-action="engine" data-kind="${kind}" data-engine="baidu">Baidu</button>
               </div>
-              <span class="input-helper">Paste, type, or use commas to separate entries.</span>
+              <span class="input-helper">Separate with commas, 、, new lines, or extra spaces.</span>
             </div>
           </div>
           <div id="utility-results">${utilityResultsHtml(kind)}</div>
         </section>
       </main>
     </div>`;
+  updateUtilitySelection(kind);
 }
 
 async function ensureAssets() {
@@ -990,7 +1008,12 @@ function renderApp() {
 
 function updateUtilityResults(kind) {
   const target = document.querySelector("#utility-results");
-  if (target && currentRoute() === `/${kind}`) target.innerHTML = utilityResultsHtml(kind);
+  if (target && currentRoute() === `/${kind}`) {
+    const previousScroll = target.querySelector(".result-list")?.scrollTop || 0;
+    target.innerHTML = utilityResultsHtml(kind);
+    target.querySelector(".result-list").scrollTop = previousScroll;
+    updateUtilitySelection(kind);
+  }
 }
 
 function updateIconResults() {
@@ -1379,19 +1402,24 @@ document.addEventListener("click", (event) => {
     const utility = state.utility[kind];
     if (trigger.checked) utility.selected.add(id);
     else utility.selected.delete(id);
-    updateUtilityResults(kind);
+    updateUtilitySelection(kind);
     return;
   }
   if (action === "select-all") {
     const utility = state.utility[kind];
-    const everySelected = utility.results.length && utility.selected.size === utility.results.length;
-    utility.selected = everySelected ? new Set() : new Set(utility.results.map((item) => item.id));
-    updateUtilityResults(kind);
+    utility.selected = trigger.checked ? new Set(utility.results.map((item) => item.id)) : new Set();
+    document.querySelectorAll(`#utility-results [data-action="toggle-result"]`).forEach((checkbox) => {
+      checkbox.checked = trigger.checked;
+    });
+    updateUtilitySelection(kind);
     return;
   }
-  if (action === "clear-utility") {
-    state.utility[kind] = createUtilityState();
-    renderApp();
+  if (action === "clear-selection") {
+    state.utility[kind].selected.clear();
+    document.querySelectorAll(`#utility-results [data-action="toggle-result"]`).forEach((checkbox) => {
+      checkbox.checked = false;
+    });
+    updateUtilitySelection(kind);
     return;
   }
   if (action === "engine") {
@@ -1574,6 +1602,12 @@ document.addEventListener("focusout", (event) => {
 
 document.addEventListener("change", (event) => {
   const target = event.target;
+  if (target.matches('[data-action="edit-result"]')) {
+    const utility = state.utility[target.dataset.kind];
+    utility.raw = utility.results.map((item) => item.name).join("\n");
+    document.querySelector(`[data-utility-input="${target.dataset.kind}"]`).value = utility.raw;
+    return;
+  }
   if (target.matches('[data-action="change-asset-group"]')) {
     const asset = (state.assets || []).find((item) => item.id === target.dataset.id);
     if (!asset) return;
