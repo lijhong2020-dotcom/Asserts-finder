@@ -144,7 +144,7 @@ function assetSearchCorpus(asset) {
     getAssetGroup(asset),
     asset.category,
     ...getAssetTags(asset),
-    ...fieldValues(asset, ["semantic_tags_en", "semantic_tags_zh", "concepts_en", "concepts_zh"]),
+    ...fieldValues(asset, ["visual_tags_en", "semantic_tags_en", "semantic_tags_zh", "concepts_en", "concepts_zh"]),
   ]
     .join(" ")
     .toLocaleLowerCase();
@@ -155,7 +155,7 @@ function assetSearchScore(asset, query) {
   if (!normalizedQuery) return 0;
   const directFields = [asset.name, displayAssetName(asset), ...(asset.aliases || [])].join(" ").toLocaleLowerCase();
   const tagFields = getAssetTags(asset).join(" ").toLocaleLowerCase();
-  const conceptFields = fieldValues(asset, ["semantic_tags_en", "semantic_tags_zh", "concepts_en", "concepts_zh"]).join(" ").toLocaleLowerCase();
+  const conceptFields = fieldValues(asset, ["visual_tags_en", "semantic_tags_en", "semantic_tags_zh", "concepts_en", "concepts_zh"]).join(" ").toLocaleLowerCase();
   const terms = queryTerms(query);
   if (directFields.includes(normalizedQuery)) return 100;
   if (tagFields.includes(normalizedQuery)) return 80;
@@ -471,6 +471,7 @@ function getAssetGroup(asset) {
 function baseAssetTags(asset) {
   return unique([
     ...(asset.zh_tags || []),
+    ...fieldValues(asset, ["visual_tags_en"]),
     ...fieldValues(asset, ["semantic_tags_zh"]),
   ]);
 }
