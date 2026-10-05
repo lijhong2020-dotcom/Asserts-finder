@@ -16,9 +16,12 @@
     "files": [
       "index.html",
       "app.js",
+      "image-ocr.js",
+      "vendor/ocr/**/*",
       "styles.css",
       "supabase-config.js",
       "asset-index.js",
+      "asset-index-ppt.js",
       "asset-index.json",
       "asset-svg-*.js",
       "asset-png-flags.js",
@@ -46,5 +49,10 @@
   "devDependencies": {
     "electron": "^43.2.0",
     "electron-builder": "^26.15.3"
+  },
+  "dependencies": {
+    "@tesseract.js-data/chi_sim": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^7.0.0"
   }
 }

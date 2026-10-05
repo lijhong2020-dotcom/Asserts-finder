@@ -233,7 +233,7 @@ function isActiveRoute(route) {
 function header() {
   const navItems = [
     ["/logos", "logo", "Logo Search"],
-    ["/images", "image", "Image Search"],
+    ["/images", "image", "Image to Excel"],
     ["/icons", "layers", "Icon Library"],
   ];
   return `
@@ -266,7 +266,7 @@ function renderHome() {
         <h1 class="launcher__title"><img class="brand-logo brand-logo--hero" src="./assets/telescope.svg" alt="" />Asset Finder</h1>
         <div class="launcher-grid">
           <a class="launcher-card" href="#/logos"> <span class="launcher-card__icon">${icon("logo")}</span><span>Logo Search</span></a>
-          <a class="launcher-card" href="#/images"><span class="launcher-card__icon">${icon("image")}</span><span>Image Search</span></a>
+          <a class="launcher-card" href="#/images"><span class="launcher-card__icon">${icon("image")}</span><span>Image to Excel</span></a>
           <a class="launcher-card" href="#/icons"><span class="launcher-card__icon">${icon("layers")}</span><span>Icon Library</span></a>
         </div>
       </section>
@@ -782,6 +782,10 @@ function groupRowsHtml() {
     .join("");
 }
 
+function assetReviewHtml(asset, details = false) {
+  return "";
+}
+
 function assetCardHtml(asset) {
   const tags = getAssetTags(asset).slice(0, 2);
   const actionLabel = asset.format === "svg" ? "Copy SVG to PPT" : "Copy PNG";
@@ -806,6 +810,7 @@ function assetCardHtml(asset) {
             <button class="copy-icon-button" type="button" title="Download ${asset.format.toUpperCase()}" aria-label="Download ${escapeHtml(assetName)}" data-action="download-asset" data-id="${escapeHtml(asset.id)}">${icon("download")}</button>
           </div>
         </div>
+        ${assetReviewHtml(asset)}
         <div class="tag-row">${tags.map((tag, index) => `<span class="tag ${index ? "tag--neutral" : ""}">${escapeHtml(tag)}</span>`).join("")}</div>
       </div>
     </article>`;
@@ -975,6 +980,7 @@ function renderAssetDetail(assetId) {
           <div class="detail-info">
             <p class="detail-info__eyebrow">${escapeHtml(asset.format)} asset</p>
             <h1>${escapeHtml(assetName)}</h1>
+            ${assetReviewHtml(asset, true)}
             <dl class="metadata-list">
               <div class="metadata-item"><dt>Group</dt><dd><select class="group-select" data-action="change-asset-group" data-id="${escapeHtml(asset.id)}">${groups.map((group) => `<option value="${escapeHtml(group)}" ${getAssetGroup(asset) === group ? "selected" : ""}>${escapeHtml(group)}</option>`).join("")}</select></dd></div>
               <div class="metadata-item"><dt>Category</dt><dd>${escapeHtml(asset.category)}</dd></div>
@@ -997,7 +1003,7 @@ function renderApp() {
   const route = currentRoute();
   if (route === "/") return renderHome();
   if (route === "/logos") return renderUtility("logos");
-  if (route === "/images") return renderUtility("images");
+  if (route === "/images") return window.imageOcrPage.render(header());
   if (route === "/icons") return renderIconLibrary();
   if (route.startsWith("/icons/")) {
     if (!state.assets && !state.assetError) ensureAssets();
